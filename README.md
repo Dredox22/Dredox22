@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [«Что поменялось в 1С с заливки таблиц?» Простой мониторинг метаданных на Airflow и PostgreSQL](https://habr.com/ru/articles/1113556/?utm_campaign=1113556&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] 64 PR до обеда: как ИИ‑агенты ускорили разработку, а я стал узким местом](https://habr.com/ru/companies/otus/articles/1108096/?utm_campaign=1108096&utm_source=habrahabr&utm_medium=rss)
-- [«error_page 502 → /502.html» убивает корзину и SEO: правильный перехват 5xx/429 на reverse proxy](https://habr.com/ru/articles/1113546/?utm_campaign=1113546&utm_source=habrahabr&utm_medium=rss)
-- [2051 вкладок Firefox. Я сделал расширение, чтобы наконец с ними разобраться](https://habr.com/ru/articles/1113544/?utm_campaign=1113544&utm_source=habrahabr&utm_medium=rss)
-- [Биометрия при обработке ПДн и можно ли от нее уйти](https://habr.com/ru/articles/1113534/?utm_campaign=1113534&utm_source=habrahabr&utm_medium=rss)
+- [Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз](https://habr.com/ru/articles/1113634/?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss)
+- [Почтовый клиент, файловый менеджер и панель разработчика, написанные на русском языке программирования Сфера](https://habr.com/ru/articles/1113624/?utm_campaign=1113624&utm_source=habrahabr&utm_medium=rss)
+- [AI для PHP‑разработчиков. Часть 9: Model Context Protocol &lpar;MCP&rpar; или как подключить AI к существующему PHP-приложению](https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss)
+- [Стоит ли переписывать критичные узлы сразу на Assembler? Взгляд сквозь призму 400+ бенчмарков](https://habr.com/ru/articles/1113620/?utm_campaign=1113620&utm_source=habrahabr&utm_medium=rss)
+- [kvaps as a service. Теперь у каждого есть свой наслопленный Андрей Квапил](https://habr.com/ru/companies/aenix/articles/1113614/?utm_campaign=1113614&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
