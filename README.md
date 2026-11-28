@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [В команде Ubuntu анонсировали приложение Ubuntu Launcher с возможностью ИИ-ассистента](https://habr.com/ru/articles/1112986/?utm_campaign=1112986&utm_source=habrahabr&utm_medium=rss)
-- [CYS: маленький магазин на собственном движке](https://habr.com/ru/articles/1113462/?utm_campaign=1113462&utm_source=habrahabr&utm_medium=rss)
-- [Релиз открытого проекта CompressO 4.3.0 для сжатия видео на базе движка FFmpeg](https://habr.com/ru/articles/1113390/?utm_campaign=1113390&utm_source=habrahabr&utm_medium=rss)
-- [Mintland — анимированные обои для Linux Mint Cinnamon](https://habr.com/ru/articles/1113454/?utm_campaign=1113454&utm_source=habrahabr&utm_medium=rss)
-- [KeenProxy 0.11.0: как мы сломали обновления, починили память и добрались до RouterOS](https://habr.com/ru/articles/1113442/?utm_campaign=1113442&utm_source=habrahabr&utm_medium=rss)
+- [«Что поменялось в 1С с заливки таблиц?» Простой мониторинг метаданных на Airflow и PostgreSQL](https://habr.com/ru/articles/1113556/?utm_campaign=1113556&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] 64 PR до обеда: как ИИ‑агенты ускорили разработку, а я стал узким местом](https://habr.com/ru/companies/otus/articles/1108096/?utm_campaign=1108096&utm_source=habrahabr&utm_medium=rss)
+- [«error_page 502 → /502.html» убивает корзину и SEO: правильный перехват 5xx/429 на reverse proxy](https://habr.com/ru/articles/1113546/?utm_campaign=1113546&utm_source=habrahabr&utm_medium=rss)
+- [2051 вкладок Firefox. Я сделал расширение, чтобы наконец с ними разобраться](https://habr.com/ru/articles/1113544/?utm_campaign=1113544&utm_source=habrahabr&utm_medium=rss)
+- [Биометрия при обработке ПДн и можно ли от нее уйти](https://habr.com/ru/articles/1113534/?utm_campaign=1113534&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
