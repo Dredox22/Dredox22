@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Quick Commander 4.00: как я выполнил обещание двадцатилетней давности](https://habr.com/ru/articles/1113656/?utm_campaign=1113656&utm_source=habrahabr&utm_medium=rss)
-- [Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз](https://habr.com/ru/articles/1113634/?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss)
-- [Почтовый клиент, файловый менеджер и панель разработчика, написанные на русском языке программирования Сфера](https://habr.com/ru/articles/1113624/?utm_campaign=1113624&utm_source=habrahabr&utm_medium=rss)
-- [AI для PHP‑разработчиков. Часть 9: Model Context Protocol &lpar;MCP&rpar; или как подключить AI к существующему PHP‑приложению](https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss)
-- [Стоит ли переписывать критичные узлы сразу на Assembler? Взгляд сквозь призму 400+ бенчмарков](https://habr.com/ru/articles/1113620/?utm_campaign=1113620&utm_source=habrahabr&utm_medium=rss)
+- [За 2026 год журналисты выявили не менее 25 судебных дел в Англии и Уэльсе, связанных со злоупотреблениями ИИ](https://habr.com/ru/articles/1113714/?utm_campaign=1113714&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Делаю портируемым мой компилятор C для транспьютера](https://habr.com/ru/articles/1106544/?utm_campaign=1106544&utm_source=habrahabr&utm_medium=rss)
+- [GigaAM-v4 против GigaAM-v3: замерил в чем разница](https://habr.com/ru/articles/1113600/?utm_campaign=1113600&utm_source=habrahabr&utm_medium=rss)
+- [Microsoft исправила ошибку с пустым окном, вызывавшую зависание приложений Office](https://habr.com/ru/articles/1112260/?utm_campaign=1112260&utm_source=habrahabr&utm_medium=rss)
+- [Сбор новостей и геопривязка событий, когда открытой статистики не хватает — n8n + Tavily + Azure POC](https://habr.com/ru/articles/1113690/?utm_campaign=1113690&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
