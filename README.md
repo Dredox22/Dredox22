@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз](https://habr.com/ru/articles/1113634/?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss)
-- [Почтовый клиент, файловый менеджер и панель разработчика, написанные на русском языке программирования Сфера](https://habr.com/ru/articles/1113624/?utm_campaign=1113624&utm_source=habrahabr&utm_medium=rss)
-- [AI для PHP‑разработчиков. Часть 9: Model Context Protocol &lpar;MCP&rpar; или как подключить AI к существующему PHP-приложению](https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss)
+- [Quick Commander 4.00: как я выполнил обещание двадцатилетней давности](https://habr.com/ru/articles/1113656/?utm_campaign=1113656&utm_source=habrahabr&utm_medium=rss)
+- [Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз](https://habr.com/ru/articles/1113634/?utm_campaign=1113634&utm_source=habrahabr&utm_medium=rss)
+- [Почтовый клиент, файловый менеджер и панель разработчика, написанные на русском языке программирования Сфера](https://habr.com/ru/articles/1113624/?utm_campaign=1113624&utm_source=habrahabr&utm_medium=rss)
+- [AI для PHP‑разработчиков. Часть 9: Model Context Protocol &lpar;MCP&rpar; или как подключить AI к существующему PHP‑приложению](https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss)
 - [Стоит ли переписывать критичные узлы сразу на Assembler? Взгляд сквозь призму 400+ бенчмарков](https://habr.com/ru/articles/1113620/?utm_campaign=1113620&utm_source=habrahabr&utm_medium=rss)
-- [kvaps as a service. Теперь у каждого есть свой наслопленный Андрей Квапил](https://habr.com/ru/companies/aenix/articles/1113614/?utm_campaign=1113614&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
