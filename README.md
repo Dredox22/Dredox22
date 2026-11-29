@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [За 2026 год журналисты выявили не менее 25 судебных дел в Англии и Уэльсе, связанных со злоупотреблениями ИИ](https://habr.com/ru/articles/1113714/?utm_campaign=1113714&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] Делаю портируемым мой компилятор C для транспьютера](https://habr.com/ru/articles/1106544/?utm_campaign=1106544&utm_source=habrahabr&utm_medium=rss)
-- [GigaAM-v4 против GigaAM-v3: замерил в чем разница](https://habr.com/ru/articles/1113600/?utm_campaign=1113600&utm_source=habrahabr&utm_medium=rss)
-- [Microsoft исправила ошибку с пустым окном, вызывавшую зависание приложений Office](https://habr.com/ru/articles/1112260/?utm_campaign=1112260&utm_source=habrahabr&utm_medium=rss)
-- [Сбор новостей и геопривязка событий, когда открытой статистики не хватает — n8n + Tavily + Azure POC](https://habr.com/ru/articles/1113690/?utm_campaign=1113690&utm_source=habrahabr&utm_medium=rss)
+- [От ультразвукового концентратора до лазерного резонатора: учёные сомневаются, расчёты интригуют. Кто готов проверить?](https://habr.com/ru/articles/1113792/?utm_campaign=1113792&utm_source=habrahabr&utm_medium=rss)
+- [Онлайн-митап по разработке интерфейсов с помощью ИИ 10 декабря](https://habr.com/ru/articles/1113808/?utm_campaign=1113808&utm_source=habrahabr&utm_medium=rss)
+- [Миллионы этому господину за его науку!&#39;](https://habr.com/ru/articles/1113806/?utm_campaign=1113806&utm_source=habrahabr&utm_medium=rss)
+- [Бан всего Google-аккаунта за ИИ-клиенты: где паника, а за что реально банят](https://habr.com/ru/articles/1113804/?utm_campaign=1113804&utm_source=habrahabr&utm_medium=rss)
+- [XML в виде таблицы, теперь стало легче дышать](https://habr.com/ru/articles/1113802/?utm_campaign=1113802&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
