@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Вы видите здесь тетраэдр? А он есть](https://habr.com/ru/articles/1113834/?utm_campaign=1113834&utm_source=habrahabr&utm_medium=rss)
-- [История динамического моделирования АЭС. Часть 2. Куда исчезли программисты АСУ ТП за 20 лет до ИИ?](https://habr.com/ru/articles/1113832/?utm_campaign=1113832&utm_source=habrahabr&utm_medium=rss)
-- [Вайб‑кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки](https://habr.com/ru/articles/1113818/?utm_campaign=1113818&utm_source=habrahabr&utm_medium=rss)
-- [Проект выходного дня: ультимативно эффективный PNG‑компрессор](https://habr.com/ru/articles/1113796/?utm_campaign=1113796&utm_source=habrahabr&utm_medium=rss)
-- [Бесплатный онлайн‑просмотрщик Gerber‑файлов с хорошей 3D‑визуализацией](https://habr.com/ru/articles/1113816/?utm_campaign=1113816&utm_source=habrahabr&utm_medium=rss)
+- [Ruby теперь в GigaIDE: ruby-lsp, отладка и тесты в одном окне](https://habr.com/ru/companies/sberbank/articles/1112574/?utm_campaign=1112574&utm_source=habrahabr&utm_medium=rss)
+- [Минтранс выпустил чат‑бота «Такси РФ» для проверки легальности такси](https://habr.com/ru/articles/1114008/?utm_campaign=1114008&utm_source=habrahabr&utm_medium=rss)
+- [Оптические иллюзии на мозаиках из кубиков Рубика: как я собирал трехгранную 3D-мозаику](https://habr.com/ru/articles/1114006/?utm_campaign=1114006&utm_source=habrahabr&utm_medium=rss)
+- [Художники покидают Facebook** и Instagram** из‑за опасений, что ИИ украдёт их работы](https://habr.com/ru/articles/1114004/?utm_campaign=1114004&utm_source=habrahabr&utm_medium=rss)
+- [Я не программист, но собрал воркфлоу с ИИ-узлом на n8n за час. Тестирую ИИ-агента Nod](https://habr.com/ru/companies/bothub/articles/1112778/?utm_campaign=1112778&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
