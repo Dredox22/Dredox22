@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [От ультразвукового концентратора до лазерного резонатора: учёные сомневаются, расчёты интригуют. Кто готов проверить?](https://habr.com/ru/articles/1113792/?utm_campaign=1113792&utm_source=habrahabr&utm_medium=rss)
-- [Онлайн-митап по разработке интерфейсов с помощью ИИ 10 декабря](https://habr.com/ru/articles/1113808/?utm_campaign=1113808&utm_source=habrahabr&utm_medium=rss)
-- [Миллионы этому господину за его науку!&#39;](https://habr.com/ru/articles/1113806/?utm_campaign=1113806&utm_source=habrahabr&utm_medium=rss)
-- [Бан всего Google-аккаунта за ИИ-клиенты: где паника, а за что реально банят](https://habr.com/ru/articles/1113804/?utm_campaign=1113804&utm_source=habrahabr&utm_medium=rss)
-- [XML в виде таблицы, теперь стало легче дышать](https://habr.com/ru/articles/1113802/?utm_campaign=1113802&utm_source=habrahabr&utm_medium=rss)
+- [Вы видите здесь тетраэдр? А он есть](https://habr.com/ru/articles/1113834/?utm_campaign=1113834&utm_source=habrahabr&utm_medium=rss)
+- [История динамического моделирования АЭС. Часть 2. Куда исчезли программисты АСУ ТП за 20 лет до ИИ?](https://habr.com/ru/articles/1113832/?utm_campaign=1113832&utm_source=habrahabr&utm_medium=rss)
+- [Вайб‑кодинг и нагрузочное тестирование: как не терять производительность кода в эпоху агентской разработки](https://habr.com/ru/articles/1113818/?utm_campaign=1113818&utm_source=habrahabr&utm_medium=rss)
+- [Проект выходного дня: ультимативно эффективный PNG‑компрессор](https://habr.com/ru/articles/1113796/?utm_campaign=1113796&utm_source=habrahabr&utm_medium=rss)
+- [Бесплатный онлайн‑просмотрщик Gerber‑файлов с хорошей 3D‑визуализацией](https://habr.com/ru/articles/1113816/?utm_campaign=1113816&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
