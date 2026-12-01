@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Ruby теперь в GigaIDE: ruby-lsp, отладка и тесты в одном окне](https://habr.com/ru/companies/sberbank/articles/1112574/?utm_campaign=1112574&utm_source=habrahabr&utm_medium=rss)
-- [Минтранс выпустил чат‑бота «Такси РФ» для проверки легальности такси](https://habr.com/ru/articles/1114008/?utm_campaign=1114008&utm_source=habrahabr&utm_medium=rss)
-- [Оптические иллюзии на мозаиках из кубиков Рубика: как я собирал трехгранную 3D-мозаику](https://habr.com/ru/articles/1114006/?utm_campaign=1114006&utm_source=habrahabr&utm_medium=rss)
-- [Художники покидают Facebook** и Instagram** из‑за опасений, что ИИ украдёт их работы](https://habr.com/ru/articles/1114004/?utm_campaign=1114004&utm_source=habrahabr&utm_medium=rss)
-- [Я не программист, но собрал воркфлоу с ИИ-узлом на n8n за час. Тестирую ИИ-агента Nod](https://habr.com/ru/companies/bothub/articles/1112778/?utm_campaign=1112778&utm_source=habrahabr&utm_medium=rss)
+- [Цифровой синтезатор выдаёт себя не алиасингом. Часть 2: звук, спектр, цифры](https://habr.com/ru/articles/1114320/?utm_campaign=1114320&utm_source=habrahabr&utm_medium=rss)
+- [Как создать ИИ-агента для корпоративного продукта и почему «просто прикрутить LLM» не работает](https://habr.com/ru/articles/1114278/?utm_campaign=1114278&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Теперь уже об этом можно рассказать](https://habr.com/ru/articles/1114308/?utm_campaign=1114308&utm_source=habrahabr&utm_medium=rss)
+- [Превращаем бесполезный Bitcoin майнер в полезный настольный дисплей](https://habr.com/ru/articles/1114306/?utm_campaign=1114306&utm_source=habrahabr&utm_medium=rss)
+- [Один выход МТС обрывает связь с Hetzner и Apple, а больше 100 других сетей не трогает](https://habr.com/ru/articles/1114304/?utm_campaign=1114304&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
