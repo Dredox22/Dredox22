@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Цифровой синтезатор выдаёт себя не алиасингом. Часть 2: звук, спектр, цифры](https://habr.com/ru/articles/1114320/?utm_campaign=1114320&utm_source=habrahabr&utm_medium=rss)
-- [Как создать ИИ-агента для корпоративного продукта и почему «просто прикрутить LLM» не работает](https://habr.com/ru/articles/1114278/?utm_campaign=1114278&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] Теперь уже об этом можно рассказать](https://habr.com/ru/articles/1114308/?utm_campaign=1114308&utm_source=habrahabr&utm_medium=rss)
-- [Превращаем бесполезный Bitcoin майнер в полезный настольный дисплей](https://habr.com/ru/articles/1114306/?utm_campaign=1114306&utm_source=habrahabr&utm_medium=rss)
-- [Один выход МТС обрывает связь с Hetzner и Apple, а больше 100 других сетей не трогает](https://habr.com/ru/articles/1114304/?utm_campaign=1114304&utm_source=habrahabr&utm_medium=rss)
+- [Тесты зелёные, а поиск не работает: 27 дефектов в восьми проектах, написанных ИИ](https://habr.com/ru/articles/1114734/?utm_campaign=1114734&utm_source=habrahabr&utm_medium=rss)
+- [Балансировка трафика в ИИ-кластерах по законам Кирхгофа: в 50 раз быстрее классических алгоритмов](https://habr.com/ru/articles/1114294/?utm_campaign=1114294&utm_source=habrahabr&utm_medium=rss)
+- [Перо и мягкое перо](https://habr.com/ru/articles/1114730/?utm_campaign=1114730&utm_source=habrahabr&utm_medium=rss)
+- [Почему 8 тысяч охвата на Хабре превращаются в 500 читателей, или Как нас опять обманули](https://habr.com/ru/articles/1114710/?utm_campaign=1114710&utm_source=habrahabr&utm_medium=rss)
+- [Статистика Instagram* в Claude Code через официальный API](https://habr.com/ru/articles/1114722/?utm_campaign=1114722&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
