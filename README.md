@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Тесты зелёные, а поиск не работает: 27 дефектов в восьми проектах, написанных ИИ](https://habr.com/ru/articles/1114734/?utm_campaign=1114734&utm_source=habrahabr&utm_medium=rss)
-- [Балансировка трафика в ИИ-кластерах по законам Кирхгофа: в 50 раз быстрее классических алгоритмов](https://habr.com/ru/articles/1114294/?utm_campaign=1114294&utm_source=habrahabr&utm_medium=rss)
-- [Перо и мягкое перо](https://habr.com/ru/articles/1114730/?utm_campaign=1114730&utm_source=habrahabr&utm_medium=rss)
-- [Почему 8 тысяч охвата на Хабре превращаются в 500 читателей, или Как нас опять обманули](https://habr.com/ru/articles/1114710/?utm_campaign=1114710&utm_source=habrahabr&utm_medium=rss)
-- [Статистика Instagram* в Claude Code через официальный API](https://habr.com/ru/articles/1114722/?utm_campaign=1114722&utm_source=habrahabr&utm_medium=rss)
+- [Диск, который работал сам: как программное обеспечение потеряло автономность и насадилось на телеметрию](https://habr.com/ru/articles/1115186/?utm_campaign=1115186&utm_source=habrahabr&utm_medium=rss)
+- [Управление модулем Ke-USB24R из Роутер ОС через проброс USB-порта на TCP-порт Микротик](https://habr.com/ru/articles/1115144/?utm_campaign=1115144&utm_source=habrahabr&utm_medium=rss)
+- [TypeSer 2.0: 1С-like ERP-платформа на TypeScript и PostgreSQL &lpar;Apache 2.0&rpar;](https://habr.com/ru/articles/1115178/?utm_campaign=1115178&utm_source=habrahabr&utm_medium=rss)
+- [Как мы подключали Elastic APM к Gin и GORM, а заодно обнаружили проблему с отменой запросов](https://habr.com/ru/articles/1115176/?utm_campaign=1115176&utm_source=habrahabr&utm_medium=rss)
+- [Мини-задача: проверяем фильтр заявок](https://habr.com/ru/companies/naumen/articles/1115168/?utm_campaign=1115168&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
