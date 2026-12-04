@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Аппаратный BPSK-модулятор GPS-сигнала на базе STM32 и балансного смесителя](https://habr.com/ru/companies/stc_spb/articles/1115826/?utm_campaign=1115826&utm_source=habrahabr&utm_medium=rss)
-- [Как команда AI-агентов решает 200 задач в месяц всего за $200, или как я создал AI-Factory](https://habr.com/ru/companies/relog_tms/articles/1115824/?utm_campaign=1115824&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] Теория жидкостей вступает в XXI век](https://habr.com/ru/companies/first/articles/1114430/?utm_campaign=1114430&utm_source=habrahabr&utm_medium=rss)
-- [Разрушаемые стены в шутере: моя история](https://habr.com/ru/articles/1115820/?utm_campaign=1115820&utm_source=habrahabr&utm_medium=rss)
-- [RuStore бесит](https://habr.com/ru/articles/1115812/?utm_campaign=1115812&utm_source=habrahabr&utm_medium=rss)
+- [Как я вернул на раздачу терабайты переименованных файлов, не перехешируя их](https://habr.com/ru/articles/1116138/?utm_campaign=1116138&utm_source=habrahabr&utm_medium=rss)
+- [KeenProxy 1.0.0: почему для обновления роутера теперь важнее бэкап, чем новая галочка](https://habr.com/ru/articles/1116132/?utm_campaign=1116132&utm_source=habrahabr&utm_medium=rss)
+- [Вышел rex, прощай tmux &lpar;и другие&rpar;](https://habr.com/ru/articles/1116140/?utm_campaign=1116140&utm_source=habrahabr&utm_medium=rss)
+- [Продвинутый курс по Kubernetes на damn.academy. Бесплатно и интерактивно прямо в браузере или на вашем компьютере](https://habr.com/ru/companies/aenix/articles/1116134/?utm_campaign=1116134&utm_source=habrahabr&utm_medium=rss)
+- [«Можно ли по одному тексту вопроса понять, хватит ли фотографии для ответа?»](https://habr.com/ru/articles/1116124/?utm_campaign=1116124&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
