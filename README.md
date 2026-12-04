@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [ИИ-стоматолог для Planmeca. Часть 2](https://habr.com/ru/articles/1115672/?utm_campaign=1115672&utm_source=habrahabr&utm_medium=rss)
-- [От 12 дней разработки с ИИ до четырёх месяцев отладки: как я пытался связать Desktop и Android без собственного сервера](https://habr.com/ru/articles/1115670/?utm_campaign=1115670&utm_source=habrahabr&utm_medium=rss)
-- [DevSecOps как enablement: Security Champions, автоматизация и единый контур AppSec](https://habr.com/ru/companies/rshb/articles/1115668/?utm_campaign=1115668&utm_source=habrahabr&utm_medium=rss)
-- [Дать пользователю настРойки](https://habr.com/ru/articles/1115666/?utm_campaign=1115666&utm_source=habrahabr&utm_medium=rss)
-- [Студенты жалуются: трудно найти работу после вуза. Как это выглядит с другой стороны в декабре 2026 года](https://habr.com/ru/articles/1115664/?utm_campaign=1115664&utm_source=habrahabr&utm_medium=rss)
+- [Аппаратный BPSK-модулятор GPS-сигнала на базе STM32 и балансного смесителя](https://habr.com/ru/companies/stc_spb/articles/1115826/?utm_campaign=1115826&utm_source=habrahabr&utm_medium=rss)
+- [Как команда AI-агентов решает 200 задач в месяц всего за $200, или как я создал AI-Factory](https://habr.com/ru/companies/relog_tms/articles/1115824/?utm_campaign=1115824&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Теория жидкостей вступает в XXI век](https://habr.com/ru/companies/first/articles/1114430/?utm_campaign=1114430&utm_source=habrahabr&utm_medium=rss)
+- [Разрушаемые стены в шутере: моя история](https://habr.com/ru/articles/1115820/?utm_campaign=1115820&utm_source=habrahabr&utm_medium=rss)
+- [RuStore бесит](https://habr.com/ru/articles/1115812/?utm_campaign=1115812&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
