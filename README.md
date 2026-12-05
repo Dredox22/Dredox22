@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Пока все обсуждают взлом RSA-2048, я написал инструмент для поиска квантово-уязвимой криптографии](https://habr.com/ru/articles/1116242/?utm_campaign=1116242&utm_source=habrahabr&utm_medium=rss)
-- [Руки на стол, товарищи программисты, пришел Freehand](https://habr.com/ru/articles/1116240/?utm_campaign=1116240&utm_source=habrahabr&utm_medium=rss)
-- [Z.ai раздаёт 100 млн токенов GLM-5.4. Попробовал получить — оказалось не всё так просто](https://habr.com/ru/articles/1116238/?utm_campaign=1116238&utm_source=habrahabr&utm_medium=rss)
-- [Veeam устранила уязвимость, из-за которой злоумышленник может получить права администратора](https://habr.com/ru/companies/selectel/articles/1116026/?utm_campaign=1116026&utm_source=habrahabr&utm_medium=rss)
-- [Проверил трафиком свои же обещания о метаданных: что на самом деле видят сервер, Google и Apple](https://habr.com/ru/articles/1116236/?utm_campaign=1116236&utm_source=habrahabr&utm_medium=rss)
+- [Фантомная визуализация как щель в объективной реальности](https://habr.com/ru/articles/1116388/?utm_campaign=1116388&utm_source=habrahabr&utm_medium=rss)
+- [История братьев Хант](https://habr.com/ru/articles/1102122/?utm_campaign=1102122&utm_source=habrahabr&utm_medium=rss)
+- [Дизайн-долг дороже технического: почему компании продолжают его накапливать](https://habr.com/ru/articles/1116366/?utm_campaign=1116366&utm_source=habrahabr&utm_medium=rss)
+- [Почему ИИ не заработает за тебя на рынке](https://habr.com/ru/articles/1116362/?utm_campaign=1116362&utm_source=habrahabr&utm_medium=rss)
+- [Вышел открытый проект пиринговой платформы для децентрализованных видеохостингов PeerTube 9.0](https://habr.com/ru/articles/1116128/?utm_campaign=1116128&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
