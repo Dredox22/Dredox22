@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Как я вернул на раздачу терабайты переименованных файлов, не перехешируя их](https://habr.com/ru/articles/1116138/?utm_campaign=1116138&utm_source=habrahabr&utm_medium=rss)
-- [KeenProxy 1.0.0: почему для обновления роутера теперь важнее бэкап, чем новая галочка](https://habr.com/ru/articles/1116132/?utm_campaign=1116132&utm_source=habrahabr&utm_medium=rss)
-- [Вышел rex, прощай tmux &lpar;и другие&rpar;](https://habr.com/ru/articles/1116140/?utm_campaign=1116140&utm_source=habrahabr&utm_medium=rss)
-- [Продвинутый курс по Kubernetes на damn.academy. Бесплатно и интерактивно прямо в браузере или на вашем компьютере](https://habr.com/ru/companies/aenix/articles/1116134/?utm_campaign=1116134&utm_source=habrahabr&utm_medium=rss)
-- [«Можно ли по одному тексту вопроса понять, хватит ли фотографии для ответа?»](https://habr.com/ru/articles/1116124/?utm_campaign=1116124&utm_source=habrahabr&utm_medium=rss)
+- [MacAmp месяц спустя: плагины как в Winamp, только отдельными процессами, и пульт с телефона](https://habr.com/ru/articles/1115882/?utm_campaign=1115882&utm_source=habrahabr&utm_medium=rss)
+- [Адаптивный метод Кирхгофа: балансировка потоков на графах без перебора путей против Envoy, Hedge и ECMP](https://habr.com/ru/articles/1116178/?utm_campaign=1116178&utm_source=habrahabr&utm_medium=rss)
+- [Проектируем двухосевую платформу на NEMA 17 и MG996R под 3D-печать: от эскиза до открытого репозитория](https://habr.com/ru/articles/1116048/?utm_campaign=1116048&utm_source=habrahabr&utm_medium=rss)
+- [Как я поставил Claude Code на расписание и не сломал main](https://habr.com/ru/articles/1116162/?utm_campaign=1116162&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Модель одна, результат разный: что я взял из разбора 11 агентов для программирования](https://habr.com/ru/articles/1116160/?utm_campaign=1116160&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
