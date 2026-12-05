@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [MacAmp месяц спустя: плагины как в Winamp, только отдельными процессами, и пульт с телефона](https://habr.com/ru/articles/1115882/?utm_campaign=1115882&utm_source=habrahabr&utm_medium=rss)
-- [Адаптивный метод Кирхгофа: балансировка потоков на графах без перебора путей против Envoy, Hedge и ECMP](https://habr.com/ru/articles/1116178/?utm_campaign=1116178&utm_source=habrahabr&utm_medium=rss)
-- [Проектируем двухосевую платформу на NEMA 17 и MG996R под 3D-печать: от эскиза до открытого репозитория](https://habr.com/ru/articles/1116048/?utm_campaign=1116048&utm_source=habrahabr&utm_medium=rss)
-- [Как я поставил Claude Code на расписание и не сломал main](https://habr.com/ru/articles/1116162/?utm_campaign=1116162&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] Модель одна, результат разный: что я взял из разбора 11 агентов для программирования](https://habr.com/ru/articles/1116160/?utm_campaign=1116160&utm_source=habrahabr&utm_medium=rss)
+- [Пока все обсуждают взлом RSA-2048, я написал инструмент для поиска квантово-уязвимой криптографии](https://habr.com/ru/articles/1116242/?utm_campaign=1116242&utm_source=habrahabr&utm_medium=rss)
+- [Руки на стол, товарищи программисты, пришел Freehand](https://habr.com/ru/articles/1116240/?utm_campaign=1116240&utm_source=habrahabr&utm_medium=rss)
+- [Z.ai раздаёт 100 млн токенов GLM-5.4. Попробовал получить — оказалось не всё так просто](https://habr.com/ru/articles/1116238/?utm_campaign=1116238&utm_source=habrahabr&utm_medium=rss)
+- [Veeam устранила уязвимость, из-за которой злоумышленник может получить права администратора](https://habr.com/ru/companies/selectel/articles/1116026/?utm_campaign=1116026&utm_source=habrahabr&utm_medium=rss)
+- [Проверил трафиком свои же обещания о метаданных: что на самом деле видят сервер, Google и Apple](https://habr.com/ru/articles/1116236/?utm_campaign=1116236&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
