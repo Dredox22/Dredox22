@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Фантомная визуализация как щель в объективной реальности](https://habr.com/ru/articles/1116388/?utm_campaign=1116388&utm_source=habrahabr&utm_medium=rss)
-- [История братьев Хант](https://habr.com/ru/articles/1102122/?utm_campaign=1102122&utm_source=habrahabr&utm_medium=rss)
-- [Дизайн-долг дороже технического: почему компании продолжают его накапливать](https://habr.com/ru/articles/1116366/?utm_campaign=1116366&utm_source=habrahabr&utm_medium=rss)
-- [Почему ИИ не заработает за тебя на рынке](https://habr.com/ru/articles/1116362/?utm_campaign=1116362&utm_source=habrahabr&utm_medium=rss)
-- [Вышел открытый проект пиринговой платформы для децентрализованных видеохостингов PeerTube 9.0](https://habr.com/ru/articles/1116128/?utm_campaign=1116128&utm_source=habrahabr&utm_medium=rss)
+- [Домашняя генерация на Qwen4: 45 ток/сек на старой GTX 1070. Рабочее место за 43 т. р](https://habr.com/ru/articles/1116430/?utm_campaign=1116430&utm_source=habrahabr&utm_medium=rss)
+- [Ещё один маппер для PHP: Часть 2](https://habr.com/ru/articles/1116428/?utm_campaign=1116428&utm_source=habrahabr&utm_medium=rss)
+- [Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D-сканер для Galaxy S25 Ultra](https://habr.com/ru/articles/1116426/?utm_campaign=1116426&utm_source=habrahabr&utm_medium=rss)
+- [Рукопожатие проходит, первый байт пропадает: целую /24 отрезали от домашнего интернета, а из облаков она открыта](https://habr.com/ru/companies/redatlas/articles/1116424/?utm_campaign=1116424&utm_source=habrahabr&utm_medium=rss)
+- [OpenAI и Anthropic сделали совместное заявление о новых криптографических рисках](https://habr.com/ru/articles/1116418/?utm_campaign=1116418&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
