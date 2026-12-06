@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Домашняя генерация на Qwen4: 45 ток/сек на старой GTX 1070. Рабочее место за 43 т. р](https://habr.com/ru/articles/1116430/?utm_campaign=1116430&utm_source=habrahabr&utm_medium=rss)
-- [Ещё один маппер для PHP: Часть 2](https://habr.com/ru/articles/1116428/?utm_campaign=1116428&utm_source=habrahabr&utm_medium=rss)
-- [Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D-сканер для Galaxy S25 Ultra](https://habr.com/ru/articles/1116426/?utm_campaign=1116426&utm_source=habrahabr&utm_medium=rss)
-- [Рукопожатие проходит, первый байт пропадает: целую /24 отрезали от домашнего интернета, а из облаков она открыта](https://habr.com/ru/companies/redatlas/articles/1116424/?utm_campaign=1116424&utm_source=habrahabr&utm_medium=rss)
-- [OpenAI и Anthropic сделали совместное заявление о новых криптографических рисках](https://habr.com/ru/articles/1116418/?utm_campaign=1116418&utm_source=habrahabr&utm_medium=rss)
+- [Подковать блоху. ПЛК на микроконтроллере STM32G030 и FPGA Altera Cyclone 4](https://habr.com/ru/articles/1116480/?utm_campaign=1116480&utm_source=habrahabr&utm_medium=rss)
+- [Хороший, плохой, злой Терминатор — кто и как заставляет нейросеть выполнять скрытые инструкции](https://habr.com/ru/companies/profi_ru/articles/1116466/?utm_campaign=1116466&utm_source=habrahabr&utm_medium=rss)
+- [Сайт G.Skill взломали для распространения вредоносного ПО с бэкдором](https://habr.com/ru/articles/1116474/?utm_campaign=1116474&utm_source=habrahabr&utm_medium=rss)
+- [Вечные указатели, AOB и GUID: три способа найти данные игры после перезапуска](https://habr.com/ru/articles/1116472/?utm_campaign=1116472&utm_source=habrahabr&utm_medium=rss)
+- [Что такое функция и почему нейросеть всего лишь функция | Лучший курс по глубокому обучению #1](https://habr.com/ru/articles/1116468/?utm_campaign=1116468&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
