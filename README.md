@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Подковать блоху. ПЛК на микроконтроллере STM32G030 и FPGA Altera Cyclone 4](https://habr.com/ru/articles/1116480/?utm_campaign=1116480&utm_source=habrahabr&utm_medium=rss)
-- [Хороший, плохой, злой Терминатор — кто и как заставляет нейросеть выполнять скрытые инструкции](https://habr.com/ru/companies/profi_ru/articles/1116466/?utm_campaign=1116466&utm_source=habrahabr&utm_medium=rss)
-- [Сайт G.Skill взломали для распространения вредоносного ПО с бэкдором](https://habr.com/ru/articles/1116474/?utm_campaign=1116474&utm_source=habrahabr&utm_medium=rss)
-- [Вечные указатели, AOB и GUID: три способа найти данные игры после перезапуска](https://habr.com/ru/articles/1116472/?utm_campaign=1116472&utm_source=habrahabr&utm_medium=rss)
-- [Что такое функция и почему нейросеть всего лишь функция | Лучший курс по глубокому обучению #1](https://habr.com/ru/articles/1116468/?utm_campaign=1116468&utm_source=habrahabr&utm_medium=rss)
+- [Гипотеза Римана. Часть третья: бухгалтерия выигрыша и цены](https://habr.com/ru/articles/1116632/?utm_campaign=1116632&utm_source=habrahabr&utm_medium=rss)
+- [Магия prompt-инга | Заклинание #1 «МЕТА-ИНФОРМАЦИЯ»](https://habr.com/ru/articles/1116402/?utm_campaign=1116402&utm_source=habrahabr&utm_medium=rss)
+- [Open RPM — тест прогрессивных матриц Равена в браузере на чистом JavaScript](https://habr.com/ru/articles/1116634/?utm_campaign=1116634&utm_source=habrahabr&utm_medium=rss)
+- [Кодинг-бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next](https://habr.com/ru/articles/1116628/?utm_campaign=1116628&utm_source=habrahabr&utm_medium=rss)
+- [Ваш телефон на Android — скоро перестанет быть вашим](https://habr.com/ru/articles/1116622/?utm_campaign=1116622&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
