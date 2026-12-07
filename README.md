@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Гипотеза Римана. Часть третья: бухгалтерия выигрыша и цены](https://habr.com/ru/articles/1116632/?utm_campaign=1116632&utm_source=habrahabr&utm_medium=rss)
-- [Магия prompt-инга | Заклинание #1 «МЕТА-ИНФОРМАЦИЯ»](https://habr.com/ru/articles/1116402/?utm_campaign=1116402&utm_source=habrahabr&utm_medium=rss)
-- [Open RPM — тест прогрессивных матриц Равена в браузере на чистом JavaScript](https://habr.com/ru/articles/1116634/?utm_campaign=1116634&utm_source=habrahabr&utm_medium=rss)
-- [Кодинг-бенчмарк на RTX 3080: сравниваем Qwen 4 35B A3B, Inkling 2 Mini и Qwen3.8 Flash Next](https://habr.com/ru/articles/1116628/?utm_campaign=1116628&utm_source=habrahabr&utm_medium=rss)
-- [Ваш телефон на Android — скоро перестанет быть вашим](https://habr.com/ru/articles/1116622/?utm_campaign=1116622&utm_source=habrahabr&utm_medium=rss)
+- [Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку](https://habr.com/ru/articles/1116690/?utm_campaign=1116690&utm_source=habrahabr&utm_medium=rss)
+- [Номерок не оставлю. 7 мессенджеров для переписки без обмена телефонами](https://habr.com/ru/articles/1116674/?utm_campaign=1116674&utm_source=habrahabr&utm_medium=rss)
+- [Мне грустно об этом говорить, но фронтенд всё](https://habr.com/ru/articles/1116666/?utm_campaign=1116666&utm_source=habrahabr&utm_medium=rss)
+- [Эквивалентность Inverse Square Root Unit и производной Pseudo‑Huber Loss](https://habr.com/ru/articles/1116662/?utm_campaign=1116662&utm_source=habrahabr&utm_medium=rss)
+- [10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395](https://habr.com/ru/articles/1116646/?utm_campaign=1116646&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
