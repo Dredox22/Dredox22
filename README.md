@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Пользователь говорит «ничего не работает»: как L1 превращает это в нормальную заявку](https://habr.com/ru/articles/1116690/?utm_campaign=1116690&utm_source=habrahabr&utm_medium=rss)
-- [Номерок не оставлю. 7 мессенджеров для переписки без обмена телефонами](https://habr.com/ru/articles/1116674/?utm_campaign=1116674&utm_source=habrahabr&utm_medium=rss)
-- [Мне грустно об этом говорить, но фронтенд всё](https://habr.com/ru/articles/1116666/?utm_campaign=1116666&utm_source=habrahabr&utm_medium=rss)
-- [Эквивалентность Inverse Square Root Unit и производной Pseudo‑Huber Loss](https://habr.com/ru/articles/1116662/?utm_campaign=1116662&utm_source=habrahabr&utm_medium=rss)
-- [10 движков для Qwen3.8 Flash-Next на мини-ПК GMKtec EVO-X2 с AMD Ryzen AI Max+ 395](https://habr.com/ru/articles/1116646/?utm_campaign=1116646&utm_source=habrahabr&utm_medium=rss)
+- [Homescript управляет умным домом подходящим для разработчиков образом](https://habr.com/ru/articles/1116700/?utm_campaign=1116700&utm_source=habrahabr&utm_medium=rss)
+- [Больше памяти, медленнее сборка: почему iOS приложения в виртуалках на Mac mini собирались на треть дольше](https://habr.com/ru/companies/tbank/articles/1116030/?utm_campaign=1116030&utm_source=habrahabr&utm_medium=rss)
+- [Аноним прислал математикам 4,5 млн строк Lean-кода с заявкой на решение открытой проблемы геометрии](https://habr.com/ru/companies/bothub/articles/1116772/?utm_campaign=1116772&utm_source=habrahabr&utm_medium=rss)
+- [Операторов связи оштрафовали более чем по 100 делам о нарушениях при установке СОРМ](https://habr.com/ru/articles/1116808/?utm_campaign=1116808&utm_source=habrahabr&utm_medium=rss)
+- [Интерфейс 1990 года, нейросеть 2026-го: AI-агент и человек разбирают сбои в одном окне Turbo Vision](https://habr.com/ru/articles/1116804/?utm_campaign=1116804&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
