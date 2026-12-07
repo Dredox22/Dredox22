@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Homescript управляет умным домом подходящим для разработчиков образом](https://habr.com/ru/articles/1116700/?utm_campaign=1116700&utm_source=habrahabr&utm_medium=rss)
-- [Больше памяти, медленнее сборка: почему iOS приложения в виртуалках на Mac mini собирались на треть дольше](https://habr.com/ru/companies/tbank/articles/1116030/?utm_campaign=1116030&utm_source=habrahabr&utm_medium=rss)
-- [Аноним прислал математикам 4,5 млн строк Lean-кода с заявкой на решение открытой проблемы геометрии](https://habr.com/ru/companies/bothub/articles/1116772/?utm_campaign=1116772&utm_source=habrahabr&utm_medium=rss)
-- [Операторов связи оштрафовали более чем по 100 делам о нарушениях при установке СОРМ](https://habr.com/ru/articles/1116808/?utm_campaign=1116808&utm_source=habrahabr&utm_medium=rss)
-- [Интерфейс 1990 года, нейросеть 2026-го: AI-агент и человек разбирают сбои в одном окне Turbo Vision](https://habr.com/ru/articles/1116804/?utm_campaign=1116804&utm_source=habrahabr&utm_medium=rss)
+- [Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable](https://habr.com/ru/articles/1117164/?utm_campaign=1117164&utm_source=habrahabr&utm_medium=rss)
+- [Генерация типобезопасных fluent-цепочек в C# на этапе компиляции с помощью Roslyn](https://habr.com/ru/articles/1117162/?utm_campaign=1117162&utm_source=habrahabr&utm_medium=rss)
+- [Может ли десяток Клавдиев собрать Game Dev Story обратно](https://habr.com/ru/articles/1116166/?utm_campaign=1116166&utm_source=habrahabr&utm_medium=rss)
+- [Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?](https://habr.com/ru/articles/1117156/?utm_campaign=1117156&utm_source=habrahabr&utm_medium=rss)
+- [Discriminated Unions в C# 15](https://habr.com/ru/articles/1117152/?utm_campaign=1117152&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
