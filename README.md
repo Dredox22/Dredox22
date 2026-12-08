@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable](https://habr.com/ru/articles/1117164/?utm_campaign=1117164&utm_source=habrahabr&utm_medium=rss)
-- [Генерация типобезопасных fluent-цепочек в C# на этапе компиляции с помощью Roslyn](https://habr.com/ru/articles/1117162/?utm_campaign=1117162&utm_source=habrahabr&utm_medium=rss)
-- [Может ли десяток Клавдиев собрать Game Dev Story обратно](https://habr.com/ru/articles/1116166/?utm_campaign=1116166&utm_source=habrahabr&utm_medium=rss)
-- [Если главный эффект LLM — не замена человека, а возможность впервые инженерно увидеть и перестроить собственный разум?](https://habr.com/ru/articles/1117156/?utm_campaign=1117156&utm_source=habrahabr&utm_medium=rss)
-- [Discriminated Unions в C# 15](https://habr.com/ru/articles/1117152/?utm_campaign=1117152&utm_source=habrahabr&utm_medium=rss)
+- [Пишем функции для работы с датой на Go: Быстрый старт](https://habr.com/ru/articles/1117330/?utm_campaign=1117330&utm_source=habrahabr&utm_medium=rss)
+- [Нейропарсинга вам в ленту: трекер цен для любого магазина](https://habr.com/ru/articles/1117298/?utm_campaign=1117298&utm_source=habrahabr&utm_medium=rss)
+- [GEO без иллюзий: какой текст цитируют нейросети и как измерить результат](https://habr.com/ru/companies/first/articles/1116832/?utm_campaign=1116832&utm_source=habrahabr&utm_medium=rss)
+- [Claude Code и Codex в одном чате: как мы превратили рабочий ПК в сервер для ИИ-агентов](https://habr.com/ru/articles/1117296/?utm_campaign=1117296&utm_source=habrahabr&utm_medium=rss)
+- [Энтузиасты оживили webOS: HP TouchPad получает обновления по воздуху спустя 15 лет](https://habr.com/ru/companies/selectel/articles/1117234/?utm_campaign=1117234&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
