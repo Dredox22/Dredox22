@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Пишем функции для работы с датой на Go: Быстрый старт](https://habr.com/ru/articles/1117330/?utm_campaign=1117330&utm_source=habrahabr&utm_medium=rss)
-- [Нейропарсинга вам в ленту: трекер цен для любого магазина](https://habr.com/ru/articles/1117298/?utm_campaign=1117298&utm_source=habrahabr&utm_medium=rss)
-- [GEO без иллюзий: какой текст цитируют нейросети и как измерить результат](https://habr.com/ru/companies/first/articles/1116832/?utm_campaign=1116832&utm_source=habrahabr&utm_medium=rss)
-- [Claude Code и Codex в одном чате: как мы превратили рабочий ПК в сервер для ИИ-агентов](https://habr.com/ru/articles/1117296/?utm_campaign=1117296&utm_source=habrahabr&utm_medium=rss)
-- [Энтузиасты оживили webOS: HP TouchPad получает обновления по воздуху спустя 15 лет](https://habr.com/ru/companies/selectel/articles/1117234/?utm_campaign=1117234&utm_source=habrahabr&utm_medium=rss)
+- [Цифровое управление затуханием: практическое руководство по PE4302](https://habr.com/ru/articles/1117690/?utm_campaign=1117690&utm_source=habrahabr&utm_medium=rss)
+- [Промпты с точки зрения математики](https://habr.com/ru/articles/1117688/?utm_campaign=1117688&utm_source=habrahabr&utm_medium=rss)
+- [Сказ о том, как мы с агентом кластер чинили](https://habr.com/ru/articles/1117632/?utm_campaign=1117632&utm_source=habrahabr&utm_medium=rss)
+- [Энтузиасты запустили российское зеркало бесплатной образовательной платфомы damn-academy.ru](https://habr.com/ru/articles/1117682/?utm_campaign=1117682&utm_source=habrahabr&utm_medium=rss)
+- [AgentWard: однофайловый сканер безопасности AI-агентов, SKILL.md и MCP на Rust &lpar;~3 МБ, GUI + CLI + MCP&rpar;](https://habr.com/ru/articles/1117680/?utm_campaign=1117680&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
