@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Fresher: Как я создал open-source Mac Cleaner на Rust и TypeScript с помощью Claude](https://habr.com/ru/articles/1117742/?utm_campaign=1117742&utm_source=habrahabr&utm_medium=rss)
-- [NEX — язык программирования для нейросетей](https://habr.com/ru/articles/1117740/?utm_campaign=1117740&utm_source=habrahabr&utm_medium=rss)
-- [POWERLINK против будущего: почему технически элегантный промышленный протокол оказался на обочине](https://habr.com/ru/articles/1117738/?utm_campaign=1117738&utm_source=habrahabr&utm_medium=rss)
-- [Охота за микроамперами. Заставляем DeepSeek снимать профиль микропотребления через Python](https://habr.com/ru/articles/1117224/?utm_campaign=1117224&utm_source=habrahabr&utm_medium=rss)
-- [Замахнулся на MAX скиллом REA: свой клиент для Windows за 2000 долларов](https://habr.com/ru/articles/1117704/?utm_campaign=1117704&utm_source=habrahabr&utm_medium=rss)
+- [Лимиты Antigravity тают, а модель тупеет на глазах](https://habr.com/ru/articles/1118164/?utm_campaign=1118164&utm_source=habrahabr&utm_medium=rss)
+- [Бесплатную платформу damn.academy теперь можно установить локально со всеми курсами, даже без доступа к интернету](https://habr.com/ru/articles/1118142/?utm_campaign=1118142&utm_source=habrahabr&utm_medium=rss)
+- [Сами себе выписали штраф на 8 300 ₽ за простой, которого не было](https://habr.com/ru/companies/redatlas/articles/1118138/?utm_campaign=1118138&utm_source=habrahabr&utm_medium=rss)
+- [Ловец билетов в Большой театр: как я написал бота, который бронирует два места на «Щелкунчика» раньше людей](https://habr.com/ru/articles/1118134/?utm_campaign=1118134&utm_source=habrahabr&utm_medium=rss)
+- [Как собрать iOS-приложение на винде без макбука за 0 ₽ и запустить на айфоне в обход App Store: гайд, конфиг и сборка](https://habr.com/ru/articles/1118132/?utm_campaign=1118132&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
