@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Цифровое управление затуханием: практическое руководство по PE4302](https://habr.com/ru/articles/1117690/?utm_campaign=1117690&utm_source=habrahabr&utm_medium=rss)
-- [Промпты с точки зрения математики](https://habr.com/ru/articles/1117688/?utm_campaign=1117688&utm_source=habrahabr&utm_medium=rss)
-- [Сказ о том, как мы с агентом кластер чинили](https://habr.com/ru/articles/1117632/?utm_campaign=1117632&utm_source=habrahabr&utm_medium=rss)
-- [Энтузиасты запустили российское зеркало бесплатной образовательной платфомы damn-academy.ru](https://habr.com/ru/articles/1117682/?utm_campaign=1117682&utm_source=habrahabr&utm_medium=rss)
-- [AgentWard: однофайловый сканер безопасности AI-агентов, SKILL.md и MCP на Rust &lpar;~3 МБ, GUI + CLI + MCP&rpar;](https://habr.com/ru/articles/1117680/?utm_campaign=1117680&utm_source=habrahabr&utm_medium=rss)
+- [Fresher: Как я создал open-source Mac Cleaner на Rust и TypeScript с помощью Claude](https://habr.com/ru/articles/1117742/?utm_campaign=1117742&utm_source=habrahabr&utm_medium=rss)
+- [NEX — язык программирования для нейросетей](https://habr.com/ru/articles/1117740/?utm_campaign=1117740&utm_source=habrahabr&utm_medium=rss)
+- [POWERLINK против будущего: почему технически элегантный промышленный протокол оказался на обочине](https://habr.com/ru/articles/1117738/?utm_campaign=1117738&utm_source=habrahabr&utm_medium=rss)
+- [Охота за микроамперами. Заставляем DeepSeek снимать профиль микропотребления через Python](https://habr.com/ru/articles/1117224/?utm_campaign=1117224&utm_source=habrahabr&utm_medium=rss)
+- [Замахнулся на MAX скиллом REA: свой клиент для Windows за 2000 долларов](https://habr.com/ru/articles/1117704/?utm_campaign=1117704&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
