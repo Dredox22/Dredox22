@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Лимиты Antigravity тают, а модель тупеет на глазах](https://habr.com/ru/articles/1118164/?utm_campaign=1118164&utm_source=habrahabr&utm_medium=rss)
-- [Бесплатную платформу damn.academy теперь можно установить локально со всеми курсами, даже без доступа к интернету](https://habr.com/ru/articles/1118142/?utm_campaign=1118142&utm_source=habrahabr&utm_medium=rss)
-- [Сами себе выписали штраф на 8 300 ₽ за простой, которого не было](https://habr.com/ru/companies/redatlas/articles/1118138/?utm_campaign=1118138&utm_source=habrahabr&utm_medium=rss)
-- [Ловец билетов в Большой театр: как я написал бота, который бронирует два места на «Щелкунчика» раньше людей](https://habr.com/ru/articles/1118134/?utm_campaign=1118134&utm_source=habrahabr&utm_medium=rss)
-- [Как собрать iOS-приложение на винде без макбука за 0 ₽ и запустить на айфоне в обход App Store: гайд, конфиг и сборка](https://habr.com/ru/articles/1118132/?utm_campaign=1118132&utm_source=habrahabr&utm_medium=rss)
+- [Делаем ассеты для игры в стиле ГТА с Nano Banana 2.1](https://habr.com/ru/companies/studyai/articles/1117936/?utm_campaign=1117936&utm_source=habrahabr&utm_medium=rss)
+- [Обзор ReactiveEngine v3.1.1: минус 35% памяти на узел, Zero-VDOM JSX и роутинг на сигналах](https://habr.com/ru/articles/1117930/?utm_campaign=1117930&utm_source=habrahabr&utm_medium=rss)
+- [Правда ли SaaS умер? Зачем платить за софт, который AI может написать за выходные](https://habr.com/ru/companies/yougile/articles/1118358/?utm_campaign=1118358&utm_source=habrahabr&utm_medium=rss)
+- [Hetzner открыт на 99 %, но с мобильных обрывается: какие хостеры открыты из России в декабре](https://habr.com/ru/articles/1118354/?utm_campaign=1118354&utm_source=habrahabr&utm_medium=rss)
+- [RAG-системы. Часть II: расчёт GPU-ресурсов для моделей векторизации](https://habr.com/ru/companies/itglobalcom/articles/1118346/?utm_campaign=1118346&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
