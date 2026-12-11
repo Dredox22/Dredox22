@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Архитектура гибридного мессенджера на React + Capacitor 8: борьба с «зомби-сокетами» и связка FCM + RuStore Push](https://habr.com/ru/articles/1118708/?utm_campaign=1118708&utm_source=habrahabr&utm_medium=rss)
-- [На Raspberry Pi 5 запустили macOS 27 с графическим ускорением](https://habr.com/ru/articles/1118706/?utm_campaign=1118706&utm_source=habrahabr&utm_medium=rss)
-- [ИИ не должен выдумывать слова пользователя: проверка цитат, чужие алфавиты и цепочка из четырёх моделей](https://habr.com/ru/articles/1113508/?utm_campaign=1113508&utm_source=habrahabr&utm_medium=rss)
-- [Вышла сборка Zorin OS 18.2 на пакетной базе Ubuntu 24.04.5 LTS](https://habr.com/ru/articles/1118558/?utm_campaign=1118558&utm_source=habrahabr&utm_medium=rss)
-- [Представлен открытый проект MyXterm — SSH-клиент и менеджер подключений для macOS, Windows и Linux](https://habr.com/ru/articles/1118498/?utm_campaign=1118498&utm_source=habrahabr&utm_medium=rss)
+- [Лоскутное одеяло импортозамещения: пять операционных систем, несколько каталогов и один сисадмин](https://habr.com/ru/articles/1119142/?utm_campaign=1119142&utm_source=habrahabr&utm_medium=rss)
+- [Как мы для заказчика модели бизнес‑процессов нейрослопили или…](https://habr.com/ru/articles/1119140/?utm_campaign=1119140&utm_source=habrahabr&utm_medium=rss)
+- [Я написал мессенджер. А что дальше?](https://habr.com/ru/articles/1119136/?utm_campaign=1119136&utm_source=habrahabr&utm_medium=rss)
+- [Как я объединил память Google AntiGravity, OpenAI Codex и Claude в одну локальную базу на диске](https://habr.com/ru/articles/1119132/?utm_campaign=1119132&utm_source=habrahabr&utm_medium=rss)
+- [Мой шутер на Godot зависал навсегда — без единой ошибки в логах. Причину я нашёл по шести строкам](https://habr.com/ru/articles/1119126/?utm_campaign=1119126&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
