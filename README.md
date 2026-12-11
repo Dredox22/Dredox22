@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Делаем ассеты для игры в стиле ГТА с Nano Banana 2.1](https://habr.com/ru/companies/studyai/articles/1117936/?utm_campaign=1117936&utm_source=habrahabr&utm_medium=rss)
-- [Обзор ReactiveEngine v3.1.1: минус 35% памяти на узел, Zero-VDOM JSX и роутинг на сигналах](https://habr.com/ru/articles/1117930/?utm_campaign=1117930&utm_source=habrahabr&utm_medium=rss)
-- [Правда ли SaaS умер? Зачем платить за софт, который AI может написать за выходные](https://habr.com/ru/companies/yougile/articles/1118358/?utm_campaign=1118358&utm_source=habrahabr&utm_medium=rss)
-- [Hetzner открыт на 99 %, но с мобильных обрывается: какие хостеры открыты из России в декабре](https://habr.com/ru/articles/1118354/?utm_campaign=1118354&utm_source=habrahabr&utm_medium=rss)
-- [RAG-системы. Часть II: расчёт GPU-ресурсов для моделей векторизации](https://habr.com/ru/companies/itglobalcom/articles/1118346/?utm_campaign=1118346&utm_source=habrahabr&utm_medium=rss)
+- [Архитектура гибридного мессенджера на React + Capacitor 8: борьба с «зомби-сокетами» и связка FCM + RuStore Push](https://habr.com/ru/articles/1118708/?utm_campaign=1118708&utm_source=habrahabr&utm_medium=rss)
+- [На Raspberry Pi 5 запустили macOS 27 с графическим ускорением](https://habr.com/ru/articles/1118706/?utm_campaign=1118706&utm_source=habrahabr&utm_medium=rss)
+- [ИИ не должен выдумывать слова пользователя: проверка цитат, чужие алфавиты и цепочка из четырёх моделей](https://habr.com/ru/articles/1113508/?utm_campaign=1113508&utm_source=habrahabr&utm_medium=rss)
+- [Вышла сборка Zorin OS 18.2 на пакетной базе Ubuntu 24.04.5 LTS](https://habr.com/ru/articles/1118558/?utm_campaign=1118558&utm_source=habrahabr&utm_medium=rss)
+- [Представлен открытый проект MyXterm — SSH-клиент и менеджер подключений для macOS, Windows и Linux](https://habr.com/ru/articles/1118498/?utm_campaign=1118498&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
