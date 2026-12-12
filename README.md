@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Лоскутное одеяло импортозамещения: пять операционных систем, несколько каталогов и один сисадмин](https://habr.com/ru/articles/1119142/?utm_campaign=1119142&utm_source=habrahabr&utm_medium=rss)
-- [Как мы для заказчика модели бизнес‑процессов нейрослопили или…](https://habr.com/ru/articles/1119140/?utm_campaign=1119140&utm_source=habrahabr&utm_medium=rss)
-- [Я написал мессенджер. А что дальше?](https://habr.com/ru/articles/1119136/?utm_campaign=1119136&utm_source=habrahabr&utm_medium=rss)
-- [Как я объединил память Google AntiGravity, OpenAI Codex и Claude в одну локальную базу на диске](https://habr.com/ru/articles/1119132/?utm_campaign=1119132&utm_source=habrahabr&utm_medium=rss)
-- [Мой шутер на Godot зависал навсегда — без единой ошибки в логах. Причину я нашёл по шести строкам](https://habr.com/ru/articles/1119126/?utm_campaign=1119126&utm_source=habrahabr&utm_medium=rss)
+- [Помощник, который знает вас, но не отдаёт это знание: строим ИИ-профиль прямо на телефоне](https://habr.com/ru/articles/1119232/?utm_campaign=1119232&utm_source=habrahabr&utm_medium=rss)
+- [Библиотека для “Small Basic”](https://habr.com/ru/articles/1119230/?utm_campaign=1119230&utm_source=habrahabr&utm_medium=rss)
+- [Боты входят под пользователем claude, но не берут ключи: месяц на SSH-ловушке](https://habr.com/ru/articles/1119228/?utm_campaign=1119228&utm_source=habrahabr&utm_medium=rss)
+- [Записки нейроманта №01. Почему RAG для меня мёртв?](https://habr.com/ru/articles/1119220/?utm_campaign=1119220&utm_source=habrahabr&utm_medium=rss)
+- [Как я написал с нуля 3D‑САПР и B‑Rep ядро на Rust](https://habr.com/ru/articles/1119226/?utm_campaign=1119226&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
