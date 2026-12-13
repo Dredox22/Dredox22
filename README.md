@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Помощник, который знает вас, но не отдаёт это знание: строим ИИ-профиль прямо на телефоне](https://habr.com/ru/articles/1119232/?utm_campaign=1119232&utm_source=habrahabr&utm_medium=rss)
-- [Библиотека для “Small Basic”](https://habr.com/ru/articles/1119230/?utm_campaign=1119230&utm_source=habrahabr&utm_medium=rss)
-- [Боты входят под пользователем claude, но не берут ключи: месяц на SSH-ловушке](https://habr.com/ru/articles/1119228/?utm_campaign=1119228&utm_source=habrahabr&utm_medium=rss)
-- [Записки нейроманта №01. Почему RAG для меня мёртв?](https://habr.com/ru/articles/1119220/?utm_campaign=1119220&utm_source=habrahabr&utm_medium=rss)
-- [Как я написал с нуля 3D‑САПР и B‑Rep ядро на Rust](https://habr.com/ru/articles/1119226/?utm_campaign=1119226&utm_source=habrahabr&utm_medium=rss)
+- [Выпуск обновления мультимедийного фреймворка GStreamer 1.28.10](https://habr.com/ru/articles/1119082/?utm_campaign=1119082&utm_source=habrahabr&utm_medium=rss)
+- [Быть забытым хуже, чем нелюбимым: что нужно Pascal, чтобы его выбирали для новых проектов](https://habr.com/ru/articles/1119298/?utm_campaign=1119298&utm_source=habrahabr&utm_medium=rss)
+- [Как в мой открытый телесуфлёр за неделю пришли 12 контрибьюторов](https://habr.com/ru/articles/1119378/?utm_campaign=1119378&utm_source=habrahabr&utm_medium=rss)
+- [Zephyr RTOS: Разработка системы захвата, отображения и передачи видеопотока](https://habr.com/ru/articles/1119374/?utm_campaign=1119374&utm_source=habrahabr&utm_medium=rss)
+- [Volya: агент, который разогнал свой собственный мозг до отказа](https://habr.com/ru/articles/1119372/?utm_campaign=1119372&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
