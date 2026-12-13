@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Выпуск обновления мультимедийного фреймворка GStreamer 1.28.10](https://habr.com/ru/articles/1119082/?utm_campaign=1119082&utm_source=habrahabr&utm_medium=rss)
-- [Быть забытым хуже, чем нелюбимым: что нужно Pascal, чтобы его выбирали для новых проектов](https://habr.com/ru/articles/1119298/?utm_campaign=1119298&utm_source=habrahabr&utm_medium=rss)
-- [Как в мой открытый телесуфлёр за неделю пришли 12 контрибьюторов](https://habr.com/ru/articles/1119378/?utm_campaign=1119378&utm_source=habrahabr&utm_medium=rss)
-- [Zephyr RTOS: Разработка системы захвата, отображения и передачи видеопотока](https://habr.com/ru/articles/1119374/?utm_campaign=1119374&utm_source=habrahabr&utm_medium=rss)
-- [Volya: агент, который разогнал свой собственный мозг до отказа](https://habr.com/ru/articles/1119372/?utm_campaign=1119372&utm_source=habrahabr&utm_medium=rss)
+- [Пока Яндекс модерировал мою первую игру, я сделал ещё две](https://habr.com/ru/articles/1119616/?utm_campaign=1119616&utm_source=habrahabr&utm_medium=rss)
+- [На что способна расцензуренная AI ОПГ?](https://habr.com/ru/articles/1119590/?utm_campaign=1119590&utm_source=habrahabr&utm_medium=rss)
+- [Вавилон, Армагеддон и регистр zmm0: как мы впихнули Теорию Всего в AVX-512 &lpar;и чуть не спалили питание&rpar;](https://habr.com/ru/articles/1119584/?utm_campaign=1119584&utm_source=habrahabr&utm_medium=rss)
+- [Ловушка парольных ключей доступа](https://habr.com/ru/articles/1119580/?utm_campaign=1119580&utm_source=habrahabr&utm_medium=rss)
+- [Что значит _Fld4521: как мы достаём логические названия полей из 1С и кладём их в DWH](https://habr.com/ru/articles/1119576/?utm_campaign=1119576&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
