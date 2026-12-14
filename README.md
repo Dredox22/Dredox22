@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Пока Яндекс модерировал мою первую игру, я сделал ещё две](https://habr.com/ru/articles/1119616/?utm_campaign=1119616&utm_source=habrahabr&utm_medium=rss)
-- [На что способна расцензуренная AI ОПГ?](https://habr.com/ru/articles/1119590/?utm_campaign=1119590&utm_source=habrahabr&utm_medium=rss)
-- [Вавилон, Армагеддон и регистр zmm0: как мы впихнули Теорию Всего в AVX-512 &lpar;и чуть не спалили питание&rpar;](https://habr.com/ru/articles/1119584/?utm_campaign=1119584&utm_source=habrahabr&utm_medium=rss)
-- [Ловушка парольных ключей доступа](https://habr.com/ru/articles/1119580/?utm_campaign=1119580&utm_source=habrahabr&utm_medium=rss)
-- [Что значит _Fld4521: как мы достаём логические названия полей из 1С и кладём их в DWH](https://habr.com/ru/articles/1119576/?utm_campaign=1119576&utm_source=habrahabr&utm_medium=rss)
+- [Как устроен DNS-резолвинг на самом деле? От корневых серверов до кэша браузера](https://habr.com/ru/companies/hostes/articles/1119776/?utm_campaign=1119776&utm_source=habrahabr&utm_medium=rss)
+- [Порт Redis я закрыл в мае. Чужой cron-джоб всё ещё лежал в базе в декабре](https://habr.com/ru/articles/1116910/?utm_campaign=1116910&utm_source=habrahabr&utm_medium=rss)
+- [Как устроены бизнес-процессы в Битрикс24: шаблон, экземпляр и ожидание событий](https://habr.com/ru/articles/1118190/?utm_campaign=1118190&utm_source=habrahabr&utm_medium=rss)
+- [Почему в цехе меняется шрифт в SVG и как это проверить на Python](https://habr.com/ru/articles/1119766/?utm_campaign=1119766&utm_source=habrahabr&utm_medium=rss)
+- [Как монитор JVM в IntelliJ IDEA находит процесс приложения](https://habr.com/ru/companies/otus/articles/1101914/?utm_campaign=1101914&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
