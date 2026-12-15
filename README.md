@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Как устроен DNS-резолвинг на самом деле? От корневых серверов до кэша браузера](https://habr.com/ru/companies/hostes/articles/1119776/?utm_campaign=1119776&utm_source=habrahabr&utm_medium=rss)
-- [Порт Redis я закрыл в мае. Чужой cron-джоб всё ещё лежал в базе в декабре](https://habr.com/ru/articles/1116910/?utm_campaign=1116910&utm_source=habrahabr&utm_medium=rss)
-- [Как устроены бизнес-процессы в Битрикс24: шаблон, экземпляр и ожидание событий](https://habr.com/ru/articles/1118190/?utm_campaign=1118190&utm_source=habrahabr&utm_medium=rss)
-- [Почему в цехе меняется шрифт в SVG и как это проверить на Python](https://habr.com/ru/articles/1119766/?utm_campaign=1119766&utm_source=habrahabr&utm_medium=rss)
-- [Как монитор JVM в IntelliJ IDEA находит процесс приложения](https://habr.com/ru/companies/otus/articles/1101914/?utm_campaign=1101914&utm_source=habrahabr&utm_medium=rss)
+- [Как я подключил DeepSeek к 1С через OpenCode и оплатил API](https://habr.com/ru/companies/infostart/articles/1120126/?utm_campaign=1120126&utm_source=habrahabr&utm_medium=rss)
+- [Яндекс, не пинь! Или «разрешаю писать всех в этой комнате»](https://habr.com/ru/articles/1120142/?utm_campaign=1120142&utm_source=habrahabr&utm_medium=rss)
+- [Это не AI: Как менялся найм тестировщиков в РФ и США в 2026 году](https://habr.com/ru/articles/1120184/?utm_campaign=1120184&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Полторы недели DDoS’а: как Read the Docs отбивали самую крупную атаку в истории сервиса](https://habr.com/ru/companies/flant/articles/1118408/?utm_campaign=1118408&utm_source=habrahabr&utm_medium=rss)
+- [Не только хакеры! Какие профессии есть в ИБ: гид для начинающих](https://habr.com/ru/companies/lanit/articles/1117278/?utm_campaign=1117278&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
