@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [AI Gateway: как мы мигрировали с LiteLLM на APISIX](https://habr.com/ru/companies/yadro/articles/1120678/?utm_campaign=1120678&utm_source=habrahabr&utm_medium=rss)
-- [Заказ создался дважды: идемпотентность обмена «сайт → 1С»](https://habr.com/ru/articles/1120888/?utm_campaign=1120888&utm_source=habrahabr&utm_medium=rss)
-- [Чему нас научил Kubernetes в энтерпрайзе и как изменилась Nova за последний год](https://habr.com/ru/companies/orion_soft/articles/1120884/?utm_campaign=1120884&utm_source=habrahabr&utm_medium=rss)
-- [Карта школьного курса физики](https://habr.com/ru/articles/1120870/?utm_campaign=1120870&utm_source=habrahabr&utm_medium=rss)
-- [Новости: z-score по заголовкам и ранжирование](https://habr.com/ru/articles/1120862/?utm_campaign=1120862&utm_source=habrahabr&utm_medium=rss)
+- [Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт](https://habr.com/ru/articles/1121014/?utm_campaign=1121014&utm_source=habrahabr&utm_medium=rss)
+- [Как найти компромисс при настройке сетки в DCA-стратегии](https://habr.com/ru/articles/1121012/?utm_campaign=1121012&utm_source=habrahabr&utm_medium=rss)
+- [Подключение электросчётчика Энергомера CE308 по СПОДЭС к SCADA через OPC UA](https://habr.com/ru/articles/1121010/?utm_campaign=1121010&utm_source=habrahabr&utm_medium=rss)
+- [Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера](https://habr.com/ru/companies/aenix/articles/1121008/?utm_campaign=1121008&utm_source=habrahabr&utm_medium=rss)
+- [Как устроен OpenAI Skydive и почему будущее за рилтайм агентами](https://habr.com/ru/articles/1121004/?utm_campaign=1121004&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
