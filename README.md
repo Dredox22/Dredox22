@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Как я подключил DeepSeek к 1С через OpenCode и оплатил API](https://habr.com/ru/companies/infostart/articles/1120126/?utm_campaign=1120126&utm_source=habrahabr&utm_medium=rss)
-- [Яндекс, не пинь! Или «разрешаю писать всех в этой комнате»](https://habr.com/ru/articles/1120142/?utm_campaign=1120142&utm_source=habrahabr&utm_medium=rss)
-- [Это не AI: Как менялся найм тестировщиков в РФ и США в 2026 году](https://habr.com/ru/articles/1120184/?utm_campaign=1120184&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] Полторы недели DDoS’а: как Read the Docs отбивали самую крупную атаку в истории сервиса](https://habr.com/ru/companies/flant/articles/1118408/?utm_campaign=1118408&utm_source=habrahabr&utm_medium=rss)
-- [Не только хакеры! Какие профессии есть в ИБ: гид для начинающих](https://habr.com/ru/companies/lanit/articles/1117278/?utm_campaign=1117278&utm_source=habrahabr&utm_medium=rss)
+- [Выпуск обновления открытого инструментария для конвертации видео, аудио и изображений Shutter Encoder 20.6](https://habr.com/ru/articles/1120332/?utm_campaign=1120332&utm_source=habrahabr&utm_medium=rss)
+- [CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости](https://habr.com/ru/articles/1120618/?utm_campaign=1120618&utm_source=habrahabr&utm_medium=rss)
+- [Открытый проект all-uncensored-ai сканирует ПК и предлагает поставить подходящую нейросеть без цензуры](https://habr.com/ru/articles/1120244/?utm_campaign=1120244&utm_source=habrahabr&utm_medium=rss)
+- [Вышла версия FreeBSD 15.2](https://habr.com/ru/articles/1120284/?utm_campaign=1120284&utm_source=habrahabr&utm_medium=rss)
+- [All Together: управляемый контур для агентской разработки за 16 недель](https://habr.com/ru/articles/1120612/?utm_campaign=1120612&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
