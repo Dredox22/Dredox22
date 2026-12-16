@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Выпуск обновления открытого инструментария для конвертации видео, аудио и изображений Shutter Encoder 20.6](https://habr.com/ru/articles/1120332/?utm_campaign=1120332&utm_source=habrahabr&utm_medium=rss)
-- [CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости](https://habr.com/ru/articles/1120618/?utm_campaign=1120618&utm_source=habrahabr&utm_medium=rss)
-- [Открытый проект all-uncensored-ai сканирует ПК и предлагает поставить подходящую нейросеть без цензуры](https://habr.com/ru/articles/1120244/?utm_campaign=1120244&utm_source=habrahabr&utm_medium=rss)
-- [Вышла версия FreeBSD 15.2](https://habr.com/ru/articles/1120284/?utm_campaign=1120284&utm_source=habrahabr&utm_medium=rss)
-- [All Together: управляемый контур для агентской разработки за 16 недель](https://habr.com/ru/articles/1120612/?utm_campaign=1120612&utm_source=habrahabr&utm_medium=rss)
+- [AI Gateway: как мы мигрировали с LiteLLM на APISIX](https://habr.com/ru/companies/yadro/articles/1120678/?utm_campaign=1120678&utm_source=habrahabr&utm_medium=rss)
+- [Заказ создался дважды: идемпотентность обмена «сайт → 1С»](https://habr.com/ru/articles/1120888/?utm_campaign=1120888&utm_source=habrahabr&utm_medium=rss)
+- [Чему нас научил Kubernetes в энтерпрайзе и как изменилась Nova за последний год](https://habr.com/ru/companies/orion_soft/articles/1120884/?utm_campaign=1120884&utm_source=habrahabr&utm_medium=rss)
+- [Карта школьного курса физики](https://habr.com/ru/articles/1120870/?utm_campaign=1120870&utm_source=habrahabr&utm_medium=rss)
+- [Новости: z-score по заголовкам и ранжирование](https://habr.com/ru/articles/1120862/?utm_campaign=1120862&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
