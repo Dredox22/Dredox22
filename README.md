@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Релиз LabPlot 3.0.0 — открытый кроссплатформенный проект от сообщества KDE для анализа данных и построения графиков](https://habr.com/ru/articles/1120730/?utm_campaign=1120730&utm_source=habrahabr&utm_medium=rss)
-- [Представлен децентрализованный онлайн-кинотеатр Galley](https://habr.com/ru/articles/1120646/?utm_campaign=1120646&utm_source=habrahabr&utm_medium=rss)
-- [Psi: мой первый опыт вайб-кодинга](https://habr.com/ru/articles/1121026/?utm_campaign=1121026&utm_source=habrahabr&utm_medium=rss)
-- [CVE-2026-145930 &lpar;Dirty Wrap&rpar;](https://habr.com/ru/articles/1121022/?utm_campaign=1121022&utm_source=habrahabr&utm_medium=rss)
-- [Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт](https://habr.com/ru/articles/1121014/?utm_campaign=1121014&utm_source=habrahabr&utm_medium=rss)
+- [Как мы рефакторили CI/CD в Tarantool CDC](https://habr.com/ru/companies/vktech/articles/1121348/?utm_campaign=1121348&utm_source=habrahabr&utm_medium=rss)
+- [Что упустили 64 зелёных теста на авторизацию REST API](https://habr.com/ru/articles/1121368/?utm_campaign=1121368&utm_source=habrahabr&utm_medium=rss)
+- [Rust на RISC-V: от первого запуска К1921ВГ1Т до аппаратного шифрования](https://habr.com/ru/companies/riscvalliance/articles/1121364/?utm_campaign=1121364&utm_source=habrahabr&utm_medium=rss)
+- [Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B &lpar;Sana-DiT + DC-AE&rpar; без предобученных весов. Часть 1](https://habr.com/ru/articles/1119578/?utm_campaign=1119578&utm_source=habrahabr&utm_medium=rss)
+- [Что означает блокировка Anna&#39;s Archive лично для тебя со мной?](https://habr.com/ru/articles/1121362/?utm_campaign=1121362&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
