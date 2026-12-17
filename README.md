@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
+- [Релиз LabPlot 3.0.0 — открытый кроссплатформенный проект от сообщества KDE для анализа данных и построения графиков](https://habr.com/ru/articles/1120730/?utm_campaign=1120730&utm_source=habrahabr&utm_medium=rss)
+- [Представлен децентрализованный онлайн-кинотеатр Galley](https://habr.com/ru/articles/1120646/?utm_campaign=1120646&utm_source=habrahabr&utm_medium=rss)
+- [Psi: мой первый опыт вайб-кодинга](https://habr.com/ru/articles/1121026/?utm_campaign=1121026&utm_source=habrahabr&utm_medium=rss)
+- [CVE-2026-145930 &lpar;Dirty Wrap&rpar;](https://habr.com/ru/articles/1121022/?utm_campaign=1121022&utm_source=habrahabr&utm_medium=rss)
 - [Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт](https://habr.com/ru/articles/1121014/?utm_campaign=1121014&utm_source=habrahabr&utm_medium=rss)
-- [Как найти компромисс при настройке сетки в DCA-стратегии](https://habr.com/ru/articles/1121012/?utm_campaign=1121012&utm_source=habrahabr&utm_medium=rss)
-- [Подключение электросчётчика Энергомера CE308 по СПОДЭС к SCADA через OPC UA](https://habr.com/ru/articles/1121010/?utm_campaign=1121010&utm_source=habrahabr&utm_medium=rss)
-- [Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера](https://habr.com/ru/companies/aenix/articles/1121008/?utm_campaign=1121008&utm_source=habrahabr&utm_medium=rss)
-- [Как устроен OpenAI Skydive и почему будущее за рилтайм агентами](https://habr.com/ru/articles/1121004/?utm_campaign=1121004&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
