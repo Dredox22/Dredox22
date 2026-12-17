@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Как мы рефакторили CI/CD в Tarantool CDC](https://habr.com/ru/companies/vktech/articles/1121348/?utm_campaign=1121348&utm_source=habrahabr&utm_medium=rss)
-- [Что упустили 64 зелёных теста на авторизацию REST API](https://habr.com/ru/articles/1121368/?utm_campaign=1121368&utm_source=habrahabr&utm_medium=rss)
-- [Rust на RISC-V: от первого запуска К1921ВГ1Т до аппаратного шифрования](https://habr.com/ru/companies/riscvalliance/articles/1121364/?utm_campaign=1121364&utm_source=habrahabr&utm_medium=rss)
-- [Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B &lpar;Sana-DiT + DC-AE&rpar; без предобученных весов. Часть 1](https://habr.com/ru/articles/1119578/?utm_campaign=1119578&utm_source=habrahabr&utm_medium=rss)
-- [Что означает блокировка Anna&#39;s Archive лично для тебя со мной?](https://habr.com/ru/articles/1121362/?utm_campaign=1121362&utm_source=habrahabr&utm_medium=rss)
+- [$494 млн за год без единого взлома: как устроены криптодрейнеры](https://habr.com/ru/articles/1112476/?utm_campaign=1112476&utm_source=habrahabr&utm_medium=rss)
+- [Учебно-отладочная платформа](https://habr.com/ru/articles/1121582/?utm_campaign=1121582&utm_source=habrahabr&utm_medium=rss)
+- [Файловый менеджер и медиатека для Laravel: как идея из Yii2 выросла в пакет](https://habr.com/ru/articles/1121578/?utm_campaign=1121578&utm_source=habrahabr&utm_medium=rss)
+- [Разработчик встроил компактную LLM для исправления ошибок печати прямо в механическую клавиатуру Keychron](https://habr.com/ru/articles/1121574/?utm_campaign=1121574&utm_source=habrahabr&utm_medium=rss)
+- [Копилот, но не автопилот: ошибки AI-трансформации бизнеса](https://habr.com/ru/articles/1121560/?utm_campaign=1121560&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
