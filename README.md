@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Блуждания кибернетики и идей свободы](https://habr.com/ru/articles/1122104/?utm_campaign=1122104&utm_source=habrahabr&utm_medium=rss)
-- [Заменят ли нейросети программистов?](https://habr.com/ru/articles/1122102/?utm_campaign=1122102&utm_source=habrahabr&utm_medium=rss)
-- [Как я отменял подписку на радионяню через дизассемблер](https://habr.com/ru/articles/1122100/?utm_campaign=1122100&utm_source=habrahabr&utm_medium=rss)
-- [Как я развивал свой аналог AnyDesk на C++: мультиплексор сессий, выход в RuStore](https://habr.com/ru/articles/1122098/?utm_campaign=1122098&utm_source=habrahabr&utm_medium=rss)
-- [Тащим акторы в go на примере пет-проекта &lpar;эксперимент две статьи в одной&rpar;](https://habr.com/ru/articles/1121974/?utm_campaign=1121974&utm_source=habrahabr&utm_medium=rss)
+- [Эмбеддер Perplexity, у которого не было GGUF: собрал сам, запустил без PyTorch и разогнал на Radeon 890M в 11 раз](https://habr.com/ru/articles/1122210/?utm_campaign=1122210&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Собрал руками плату 10×12 мм с ПЛИС и STM32, а ПЛИС перестала прошиваться по JTAG](https://habr.com/ru/articles/1122214/?utm_campaign=1122214&utm_source=habrahabr&utm_medium=rss)
+- [Удалил одну строку из патча Gemini Helium и сломал поиск. Все 64 теста прошли](https://habr.com/ru/articles/1122196/?utm_campaign=1122196&utm_source=habrahabr&utm_medium=rss)
+- [Что умеют AI-агенты, кроме написания кода: мои удачные и выкинутые эксперименты](https://habr.com/ru/articles/1122140/?utm_campaign=1122140&utm_source=habrahabr&utm_medium=rss)
+- [Устал выбирать кино по 40 минут и собрал рекомендатель на 36 тысяч фильмов: 5 слоев на CPU и проблема «я это уже видел»](https://habr.com/ru/articles/1122188/?utm_campaign=1122188&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
