@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Нужно ли нам проектировать интерфейсы под ИИ?](https://habr.com/ru/articles/1121672/?utm_campaign=1121672&utm_source=habrahabr&utm_medium=rss)
-- [Как Google проверяла Gemini Titanium на коде Chromium и в тестовых сетях](https://habr.com/ru/articles/1121660/?utm_campaign=1121660&utm_source=habrahabr&utm_medium=rss)
-- [Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить](https://habr.com/ru/articles/1121656/?utm_campaign=1121656&utm_source=habrahabr&utm_medium=rss)
-- [Тринадцать новых заказов на Бирже заказов Инфостарта](https://habr.com/ru/companies/infostart/articles/1121650/?utm_campaign=1121650&utm_source=habrahabr&utm_medium=rss)
-- [Кодекс чести специалистов по информационной безопасности](https://habr.com/ru/articles/1120588/?utm_campaign=1120588&utm_source=habrahabr&utm_medium=rss)
+- [Уборка /tmp по mtime каталога: сокеты tmux, PrivateTmp служб и файлы блокировок flock](https://habr.com/ru/articles/1121708/?utm_campaign=1121708&utm_source=habrahabr&utm_medium=rss)
+- [Как я написал плеер, который советует мне мои же песни](https://habr.com/ru/articles/1121706/?utm_campaign=1121706&utm_source=habrahabr&utm_medium=rss)
+- [Магия превращения постоянного тока в переменный. Часть 1: однофазные инверторы](https://habr.com/ru/articles/1120758/?utm_campaign=1120758&utm_source=habrahabr&utm_medium=rss)
+- [Топ вопросов на собеседовании Frontend‑разработчика в 2027 году](https://habr.com/ru/articles/1121692/?utm_campaign=1121692&utm_source=habrahabr&utm_medium=rss)
+- [Нужно ли нам проектировать интерфейсы под ИИ?](https://habr.com/ru/articles/1121672/?utm_campaign=1121672&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
