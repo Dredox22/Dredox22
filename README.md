@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Эмбеддер Perplexity, у которого не было GGUF: собрал сам, запустил без PyTorch и разогнал на Radeon 890M в 11 раз](https://habr.com/ru/articles/1122210/?utm_campaign=1122210&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] Собрал руками плату 10×12 мм с ПЛИС и STM32, а ПЛИС перестала прошиваться по JTAG](https://habr.com/ru/articles/1122214/?utm_campaign=1122214&utm_source=habrahabr&utm_medium=rss)
-- [Удалил одну строку из патча Gemini Helium и сломал поиск. Все 64 теста прошли](https://habr.com/ru/articles/1122196/?utm_campaign=1122196&utm_source=habrahabr&utm_medium=rss)
-- [Что умеют AI-агенты, кроме написания кода: мои удачные и выкинутые эксперименты](https://habr.com/ru/articles/1122140/?utm_campaign=1122140&utm_source=habrahabr&utm_medium=rss)
-- [Устал выбирать кино по 40 минут и собрал рекомендатель на 36 тысяч фильмов: 5 слоев на CPU и проблема «я это уже видел»](https://habr.com/ru/articles/1122188/?utm_campaign=1122188&utm_source=habrahabr&utm_medium=rss)
+- [Если получаете больше 174 тысяч на руки, с 2027 года налог на прибыль от акций для вас вырастет](https://habr.com/ru/articles/1122256/?utm_campaign=1122256&utm_source=habrahabr&utm_medium=rss)
+- [Данные без противоречий: HL7 через три больницы](https://habr.com/ru/articles/1122254/?utm_campaign=1122254&utm_source=habrahabr&utm_medium=rss)
+- [Sound‑машина: многофункциональная модель вычислений](https://habr.com/ru/articles/1122236/?utm_campaign=1122236&utm_source=habrahabr&utm_medium=rss)
+- [Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp](https://habr.com/ru/companies/raft/articles/1122146/?utm_campaign=1122146&utm_source=habrahabr&utm_medium=rss)
+- [Перекидные часы на ESP32](https://habr.com/ru/articles/1122220/?utm_campaign=1122220&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
