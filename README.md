@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Уборка /tmp по mtime каталога: сокеты tmux, PrivateTmp служб и файлы блокировок flock](https://habr.com/ru/articles/1121708/?utm_campaign=1121708&utm_source=habrahabr&utm_medium=rss)
-- [Как я написал плеер, который советует мне мои же песни](https://habr.com/ru/articles/1121706/?utm_campaign=1121706&utm_source=habrahabr&utm_medium=rss)
-- [Магия превращения постоянного тока в переменный. Часть 1: однофазные инверторы](https://habr.com/ru/articles/1120758/?utm_campaign=1120758&utm_source=habrahabr&utm_medium=rss)
-- [Топ вопросов на собеседовании Frontend‑разработчика в 2027 году](https://habr.com/ru/articles/1121692/?utm_campaign=1121692&utm_source=habrahabr&utm_medium=rss)
-- [Нужно ли нам проектировать интерфейсы под ИИ?](https://habr.com/ru/articles/1121672/?utm_campaign=1121672&utm_source=habrahabr&utm_medium=rss)
+- [Почему наивное усреднение LoRA-адаптеров &lpar;Model Soup&rpar; ломает модель: математика ошибки на 36%](https://habr.com/ru/articles/1121774/?utm_campaign=1121774&utm_source=habrahabr&utm_medium=rss)
+- [Восемь дверей в 1С: как забирать данные для аналитики и куда в этой схеме встаёт MCP](https://habr.com/ru/articles/1121772/?utm_campaign=1121772&utm_source=habrahabr&utm_medium=rss)
+- [Бесплатная интерактивная лаба по основным концепциям Kubernetes прямо в браузере: операторы и GitOps за 90 минут](https://habr.com/ru/companies/aenix/articles/1121018/?utm_campaign=1121018&utm_source=habrahabr&utm_medium=rss)
+- [Microsoft признала нарушение работы системы аутентификации в пакете Office](https://habr.com/ru/articles/1121760/?utm_campaign=1121760&utm_source=habrahabr&utm_medium=rss)
+- [Как JPEG хранит то, что вы уже удалили. Призраки цифровых фотографий](https://habr.com/ru/articles/1121670/?utm_campaign=1121670&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
