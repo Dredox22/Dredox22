@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Почему наивное усреднение LoRA-адаптеров &lpar;Model Soup&rpar; ломает модель: математика ошибки на 36%](https://habr.com/ru/articles/1121774/?utm_campaign=1121774&utm_source=habrahabr&utm_medium=rss)
-- [Восемь дверей в 1С: как забирать данные для аналитики и куда в этой схеме встаёт MCP](https://habr.com/ru/articles/1121772/?utm_campaign=1121772&utm_source=habrahabr&utm_medium=rss)
-- [Бесплатная интерактивная лаба по основным концепциям Kubernetes прямо в браузере: операторы и GitOps за 90 минут](https://habr.com/ru/companies/aenix/articles/1121018/?utm_campaign=1121018&utm_source=habrahabr&utm_medium=rss)
-- [Microsoft признала нарушение работы системы аутентификации в пакете Office](https://habr.com/ru/articles/1121760/?utm_campaign=1121760&utm_source=habrahabr&utm_medium=rss)
-- [Как JPEG хранит то, что вы уже удалили. Призраки цифровых фотографий](https://habr.com/ru/articles/1121670/?utm_campaign=1121670&utm_source=habrahabr&utm_medium=rss)
+- [Блуждания кибернетики и идей свободы](https://habr.com/ru/articles/1122104/?utm_campaign=1122104&utm_source=habrahabr&utm_medium=rss)
+- [Заменят ли нейросети программистов?](https://habr.com/ru/articles/1122102/?utm_campaign=1122102&utm_source=habrahabr&utm_medium=rss)
+- [Как я отменял подписку на радионяню через дизассемблер](https://habr.com/ru/articles/1122100/?utm_campaign=1122100&utm_source=habrahabr&utm_medium=rss)
+- [Как я развивал свой аналог AnyDesk на C++: мультиплексор сессий, выход в RuStore](https://habr.com/ru/articles/1122098/?utm_campaign=1122098&utm_source=habrahabr&utm_medium=rss)
+- [Тащим акторы в go на примере пет-проекта &lpar;эксперимент две статьи в одной&rpar;](https://habr.com/ru/articles/1121974/?utm_campaign=1121974&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
