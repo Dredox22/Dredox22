@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Зачем второй инженер, если агенты уже пишут и код, и тесты?](https://habr.com/ru/articles/1122166/?utm_campaign=1122166&utm_source=habrahabr&utm_medium=rss)
-- [Представлен открытый проект TeleDrive для использования Telegram как бесплатное облачное хранилище](https://habr.com/ru/articles/1122392/?utm_campaign=1122392&utm_source=habrahabr&utm_medium=rss)
-- [От PUBG до GTA VI: как китайская цензура меняет видеоигры](https://habr.com/ru/companies/timeweb/articles/1117910/?utm_campaign=1117910&utm_source=habrahabr&utm_medium=rss)
-- [Snap или Flatpak: я выбрал Flatpak, и дело не в скорости](https://habr.com/ru/articles/1119516/?utm_campaign=1119516&utm_source=habrahabr&utm_medium=rss)
-- [Obsidian для специалиста поддержки: как подобрать инструкцию по симптому и версии программы прямо с главной страницы](https://habr.com/ru/articles/1122368/?utm_campaign=1122368&utm_source=habrahabr&utm_medium=rss)
+- [Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента](https://habr.com/ru/articles/1122478/?utm_campaign=1122478&utm_source=habrahabr&utm_medium=rss)
+- [Торрент-стриминг в 64 МиБ памяти: планировщик по дедлайнам, жёсткий лимит кэша и симулятор роя на Rust](https://habr.com/ru/articles/1122474/?utm_campaign=1122474&utm_source=habrahabr&utm_medium=rss)
+- [Оплата DeepSeek из России с русской карты без посредников](https://habr.com/ru/articles/1122466/?utm_campaign=1122466&utm_source=habrahabr&utm_medium=rss)
+- [mitnc — лицензия против Anthropic&amp;amp;Co](https://habr.com/ru/articles/1122464/?utm_campaign=1122464&utm_source=habrahabr&utm_medium=rss)
+- [Как я охотился на белые квадраты на Xiaomi TV: веб-игра для телевизора без приложения](https://habr.com/ru/articles/1122462/?utm_campaign=1122462&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
