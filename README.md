@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента](https://habr.com/ru/articles/1122478/?utm_campaign=1122478&utm_source=habrahabr&utm_medium=rss)
-- [Торрент-стриминг в 64 МиБ памяти: планировщик по дедлайнам, жёсткий лимит кэша и симулятор роя на Rust](https://habr.com/ru/articles/1122474/?utm_campaign=1122474&utm_source=habrahabr&utm_medium=rss)
-- [Оплата DeepSeek из России с русской карты без посредников](https://habr.com/ru/articles/1122466/?utm_campaign=1122466&utm_source=habrahabr&utm_medium=rss)
-- [mitnc — лицензия против Anthropic&amp;amp;Co](https://habr.com/ru/articles/1122464/?utm_campaign=1122464&utm_source=habrahabr&utm_medium=rss)
-- [Как я охотился на белые квадраты на Xiaomi TV: веб-игра для телевизора без приложения](https://habr.com/ru/articles/1122462/?utm_campaign=1122462&utm_source=habrahabr&utm_medium=rss)
+- [Cozy Movie: автомат, который выбирает кино на вечер вдвоём](https://habr.com/ru/articles/1122520/?utm_campaign=1122520&utm_source=habrahabr&utm_medium=rss)
+- [Боты, боты и еще раз боты](https://habr.com/ru/articles/1122518/?utm_campaign=1122518&utm_source=habrahabr&utm_medium=rss)
+- [WebView2 вместо Selenium и Playwright. А что, так можно было?](https://habr.com/ru/articles/1122514/?utm_campaign=1122514&utm_source=habrahabr&utm_medium=rss)
+- [Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер](https://habr.com/ru/articles/1122508/?utm_campaign=1122508&utm_source=habrahabr&utm_medium=rss)
+- [Лицевой счёт замазал дважды. Откуда сканер взял все восемь цифр?](https://habr.com/ru/articles/1122506/?utm_campaign=1122506&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
