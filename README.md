@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
+- [Хаос в «железной» логике](https://habr.com/ru/articles/1121482/?utm_campaign=1121482&utm_source=habrahabr&utm_medium=rss)
+- [Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B &lpar;Sana-DiT + DC-AE&rpar; без предобученных весов — Часть 1](https://habr.com/ru/articles/1121674/?utm_campaign=1121674&utm_source=habrahabr&utm_medium=rss)
 - [Если получаете больше 174 тысяч на руки, с 2027 года налог на прибыль от акций для вас вырастет](https://habr.com/ru/articles/1122256/?utm_campaign=1122256&utm_source=habrahabr&utm_medium=rss)
 - [Данные без противоречий: HL7 через три больницы](https://habr.com/ru/articles/1122254/?utm_campaign=1122254&utm_source=habrahabr&utm_medium=rss)
 - [Sound‑машина: многофункциональная модель вычислений](https://habr.com/ru/articles/1122236/?utm_campaign=1122236&utm_source=habrahabr&utm_medium=rss)
-- [Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp](https://habr.com/ru/companies/raft/articles/1122146/?utm_campaign=1122146&utm_source=habrahabr&utm_medium=rss)
-- [Перекидные часы на ESP32](https://habr.com/ru/articles/1122220/?utm_campaign=1122220&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
