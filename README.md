@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Хаос в «железной» логике](https://habr.com/ru/articles/1121482/?utm_campaign=1121482&utm_source=habrahabr&utm_medium=rss)
-- [Обучаем с нуля русскоязычную T2I модель генерации изображений 0.4B &lpar;Sana-DiT + DC-AE&rpar; без предобученных весов — Часть 1](https://habr.com/ru/articles/1121674/?utm_campaign=1121674&utm_source=habrahabr&utm_medium=rss)
-- [Если получаете больше 174 тысяч на руки, с 2027 года налог на прибыль от акций для вас вырастет](https://habr.com/ru/articles/1122256/?utm_campaign=1122256&utm_source=habrahabr&utm_medium=rss)
-- [Данные без противоречий: HL7 через три больницы](https://habr.com/ru/articles/1122254/?utm_campaign=1122254&utm_source=habrahabr&utm_medium=rss)
-- [Sound‑машина: многофункциональная модель вычислений](https://habr.com/ru/articles/1122236/?utm_campaign=1122236&utm_source=habrahabr&utm_medium=rss)
+- [EFF призвала Google предоставить пользователям возможность отключить ИИ в поиске](https://habr.com/ru/articles/1122322/?utm_campaign=1122322&utm_source=habrahabr&utm_medium=rss)
+- [А вы пробовали продавать ключи на маркетплейсах?](https://habr.com/ru/articles/1122326/?utm_campaign=1122326&utm_source=habrahabr&utm_medium=rss)
+- [Microsoft исправила уязвимость старых ПК перед новыми вирусами](https://habr.com/ru/articles/1122316/?utm_campaign=1122316&utm_source=habrahabr&utm_medium=rss)
+- [«Чёрное зеркало», сезон 2: как продать 190 млн. аккаунтов, не зная, какие из них детские](https://habr.com/ru/articles/1122320/?utm_campaign=1122320&utm_source=habrahabr&utm_medium=rss)
+- [«ZX Combine: магнитофон для ретрокомпьютеров, который не жуёт кассеты &lpar;и не только&rpar;»](https://habr.com/ru/articles/1122318/?utm_campaign=1122318&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
