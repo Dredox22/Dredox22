@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [EFF призвала Google предоставить пользователям возможность отключить ИИ в поиске](https://habr.com/ru/articles/1122322/?utm_campaign=1122322&utm_source=habrahabr&utm_medium=rss)
-- [А вы пробовали продавать ключи на маркетплейсах?](https://habr.com/ru/articles/1122326/?utm_campaign=1122326&utm_source=habrahabr&utm_medium=rss)
-- [Microsoft исправила уязвимость старых ПК перед новыми вирусами](https://habr.com/ru/articles/1122316/?utm_campaign=1122316&utm_source=habrahabr&utm_medium=rss)
-- [«Чёрное зеркало», сезон 2: как продать 190 млн. аккаунтов, не зная, какие из них детские](https://habr.com/ru/articles/1122320/?utm_campaign=1122320&utm_source=habrahabr&utm_medium=rss)
-- [«ZX Combine: магнитофон для ретрокомпьютеров, который не жуёт кассеты &lpar;и не только&rpar;»](https://habr.com/ru/articles/1122318/?utm_campaign=1122318&utm_source=habrahabr&utm_medium=rss)
+- [Зачем второй инженер, если агенты уже пишут и код, и тесты?](https://habr.com/ru/articles/1122166/?utm_campaign=1122166&utm_source=habrahabr&utm_medium=rss)
+- [Представлен открытый проект TeleDrive для использования Telegram как бесплатное облачное хранилище](https://habr.com/ru/articles/1122392/?utm_campaign=1122392&utm_source=habrahabr&utm_medium=rss)
+- [От PUBG до GTA VI: как китайская цензура меняет видеоигры](https://habr.com/ru/companies/timeweb/articles/1117910/?utm_campaign=1117910&utm_source=habrahabr&utm_medium=rss)
+- [Snap или Flatpak: я выбрал Flatpak, и дело не в скорости](https://habr.com/ru/articles/1119516/?utm_campaign=1119516&utm_source=habrahabr&utm_medium=rss)
+- [Obsidian для специалиста поддержки: как подобрать инструкцию по симптому и версии программы прямо с главной страницы](https://habr.com/ru/articles/1122368/?utm_campaign=1122368&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
