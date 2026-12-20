@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Cozy Movie: автомат, который выбирает кино на вечер вдвоём](https://habr.com/ru/articles/1122520/?utm_campaign=1122520&utm_source=habrahabr&utm_medium=rss)
-- [Боты, боты и еще раз боты](https://habr.com/ru/articles/1122518/?utm_campaign=1122518&utm_source=habrahabr&utm_medium=rss)
+- [Кедр 2.0: Как я перестал бояться нажать «Старт»](https://habr.com/ru/articles/1122536/?utm_campaign=1122536&utm_source=habrahabr&utm_medium=rss)
+- [Кнопочный телефон, Raspberry Pi и Николай, или Как я автоматизировал нежелание брать трубку](https://habr.com/ru/articles/1122534/?utm_campaign=1122534&utm_source=habrahabr&utm_medium=rss)
+- [Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090](https://habr.com/ru/articles/1122532/?utm_campaign=1122532&utm_source=habrahabr&utm_medium=rss)
+- [Cozy Movie: автомат, который выбирает кино на вечер вдвоём](https://habr.com/ru/articles/1122520/?utm_campaign=1122520&utm_source=habrahabr&utm_medium=rss)
 - [WebView2 вместо Selenium и Playwright. А что, так можно было?](https://habr.com/ru/articles/1122514/?utm_campaign=1122514&utm_source=habrahabr&utm_medium=rss)
-- [Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер](https://habr.com/ru/articles/1122508/?utm_campaign=1122508&utm_source=habrahabr&utm_medium=rss)
-- [Лицевой счёт замазал дважды. Откуда сканер взял все восемь цифр?](https://habr.com/ru/articles/1122506/?utm_campaign=1122506&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
