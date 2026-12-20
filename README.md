@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Кедр 2.0: Как я перестал бояться нажать «Старт»](https://habr.com/ru/articles/1122536/?utm_campaign=1122536&utm_source=habrahabr&utm_medium=rss)
-- [Кнопочный телефон, Raspberry Pi и Николай, или Как я автоматизировал нежелание брать трубку](https://habr.com/ru/articles/1122534/?utm_campaign=1122534&utm_source=habrahabr&utm_medium=rss)
-- [Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090](https://habr.com/ru/articles/1122532/?utm_campaign=1122532&utm_source=habrahabr&utm_medium=rss)
-- [Cozy Movie: автомат, который выбирает кино на вечер вдвоём](https://habr.com/ru/articles/1122520/?utm_campaign=1122520&utm_source=habrahabr&utm_medium=rss)
-- [WebView2 вместо Selenium и Playwright. А что, так можно было?](https://habr.com/ru/articles/1122514/?utm_campaign=1122514&utm_source=habrahabr&utm_medium=rss)
+- [Вышло обновление RapidRAW 1.7.4 — открытого редактора изображений RAW](https://habr.com/ru/articles/1122212/?utm_campaign=1122212&utm_source=habrahabr&utm_medium=rss)
+- [Как Claude за три вечера портировал FreeBSD на промышленный одноплатник NAPI2](https://habr.com/ru/companies/meta-catalog/articles/1117056/?utm_campaign=1117056&utm_source=habrahabr&utm_medium=rss)
+- [Как Т‑Банк и MAX учат пользователей отключать защиту &lpar;и при чём тут Сбер&rpar;](https://habr.com/ru/articles/1122538/?utm_campaign=1122538&utm_source=habrahabr&utm_medium=rss)
+- [Создание бесконечной новостной ленты, которая не «зависает», как в Reddit](https://habr.com/ru/articles/1122560/?utm_campaign=1122560&utm_source=habrahabr&utm_medium=rss)
+- [OpenAI решили еще одну задачу тысячелетия: гипотеза Бёрча — Свиннертона-Дайера](https://habr.com/ru/companies/bothub/articles/1122566/?utm_campaign=1122566&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
