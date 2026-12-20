@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5](https://habr.com/ru/articles/1122736/?utm_campaign=1122736&utm_source=habrahabr&utm_medium=rss)
-- [Google Antigravity на своих моделях: локальный прокси вместо Cloud Code, перевод Gemini API и маршрутизация субагентов](https://habr.com/ru/articles/1122732/?utm_campaign=1122732&utm_source=habrahabr&utm_medium=rss)
-- [Своя распределённая СУБД на Rust. CQL, кворумы и LSM без магии. Часть 1](https://habr.com/ru/articles/1122722/?utm_campaign=1122722&utm_source=habrahabr&utm_medium=rss)
-- [Пять багов в функции, которая переводит ошибки нейросетей на человеческий](https://habr.com/ru/articles/1122712/?utm_campaign=1122712&utm_source=habrahabr&utm_medium=rss)
-- [STM32 + ESP32 + AI. Как я изобретал имитатор автомобильного ЭБУ со встроенным модулем диагностики на базе ИИ](https://habr.com/ru/articles/1122718/?utm_campaign=1122718&utm_source=habrahabr&utm_medium=rss)
+- [Невозможная симметрия: как собрать идеальный русский квадрат SATOR &lpar;5×5&rpar; с TTR = 100% и без единого выдуманного слова](https://habr.com/ru/articles/1122772/?utm_campaign=1122772&utm_source=habrahabr&utm_medium=rss)
+- [От 1,28 квинтиллиона комбинаций к абсолютному нулю повторов: как я написал поэму из 1 198 слов и побил мировой рекорд](https://habr.com/ru/articles/1122762/?utm_campaign=1122762&utm_source=habrahabr&utm_medium=rss)
+- [Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?](https://habr.com/ru/articles/1122756/?utm_campaign=1122756&utm_source=habrahabr&utm_medium=rss)
+- [8.8.8.8 из России: NXDOMAIN на YouTube и WhatsApp приходит от MSK-IX](https://habr.com/ru/articles/1122314/?utm_campaign=1122314&utm_source=habrahabr&utm_medium=rss)
+- [Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу](https://habr.com/ru/articles/1122746/?utm_campaign=1122746&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
