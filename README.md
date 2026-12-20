@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Вышло обновление RapidRAW 1.7.4 — открытого редактора изображений RAW](https://habr.com/ru/articles/1122212/?utm_campaign=1122212&utm_source=habrahabr&utm_medium=rss)
-- [Как Claude за три вечера портировал FreeBSD на промышленный одноплатник NAPI2](https://habr.com/ru/companies/meta-catalog/articles/1117056/?utm_campaign=1117056&utm_source=habrahabr&utm_medium=rss)
-- [Как Т‑Банк и MAX учат пользователей отключать защиту &lpar;и при чём тут Сбер&rpar;](https://habr.com/ru/articles/1122538/?utm_campaign=1122538&utm_source=habrahabr&utm_medium=rss)
-- [Создание бесконечной новостной ленты, которая не «зависает», как в Reddit](https://habr.com/ru/articles/1122560/?utm_campaign=1122560&utm_source=habrahabr&utm_medium=rss)
-- [OpenAI решили еще одну задачу тысячелетия: гипотеза Бёрча — Свиннертона-Дайера](https://habr.com/ru/companies/bothub/articles/1122566/?utm_campaign=1122566&utm_source=habrahabr&utm_medium=rss)
+- [Claude Code и Claude Desktop на своих моделях: что приходится переводить между API Anthropic, OpenAI и Gemini](https://habr.com/ru/articles/1122660/?utm_campaign=1122660&utm_source=habrahabr&utm_medium=rss)
+- [Один GoRouter на два клиента. Как мы разделили навигацию во Flutter](https://habr.com/ru/articles/1122658/?utm_campaign=1122658&utm_source=habrahabr&utm_medium=rss)
+- [Kovax MCP: как я встроил браузерный движок Servo в MCP‑сервер для ИИ‑агентов](https://habr.com/ru/articles/1122654/?utm_campaign=1122654&utm_source=habrahabr&utm_medium=rss)
+- [Почему удаление локальной LLM освобождает 0 байт: строю граф blob-ов и NTFS hardlink в утилите на 0.99 MiB](https://habr.com/ru/articles/1122618/?utm_campaign=1122618&utm_source=habrahabr&utm_medium=rss)
+- [Открытые API в банкинге старше, чем вы думаете: полвека истории от олдскульных терминалов до интеграции с Госуслугами](https://habr.com/ru/companies/mkb/articles/1122648/?utm_campaign=1122648&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
