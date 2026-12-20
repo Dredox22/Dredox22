@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Claude Code и Claude Desktop на своих моделях: что приходится переводить между API Anthropic, OpenAI и Gemini](https://habr.com/ru/articles/1122660/?utm_campaign=1122660&utm_source=habrahabr&utm_medium=rss)
-- [Один GoRouter на два клиента. Как мы разделили навигацию во Flutter](https://habr.com/ru/articles/1122658/?utm_campaign=1122658&utm_source=habrahabr&utm_medium=rss)
-- [Kovax MCP: как я встроил браузерный движок Servo в MCP‑сервер для ИИ‑агентов](https://habr.com/ru/articles/1122654/?utm_campaign=1122654&utm_source=habrahabr&utm_medium=rss)
-- [Почему удаление локальной LLM освобождает 0 байт: строю граф blob-ов и NTFS hardlink в утилите на 0.99 MiB](https://habr.com/ru/articles/1122618/?utm_campaign=1122618&utm_source=habrahabr&utm_medium=rss)
-- [Открытые API в банкинге старше, чем вы думаете: полвека истории от олдскульных терминалов до интеграции с Госуслугами](https://habr.com/ru/companies/mkb/articles/1122648/?utm_campaign=1122648&utm_source=habrahabr&utm_medium=rss)
+- [Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5](https://habr.com/ru/articles/1122736/?utm_campaign=1122736&utm_source=habrahabr&utm_medium=rss)
+- [Google Antigravity на своих моделях: локальный прокси вместо Cloud Code, перевод Gemini API и маршрутизация субагентов](https://habr.com/ru/articles/1122732/?utm_campaign=1122732&utm_source=habrahabr&utm_medium=rss)
+- [Своя распределённая СУБД на Rust. CQL, кворумы и LSM без магии. Часть 1](https://habr.com/ru/articles/1122722/?utm_campaign=1122722&utm_source=habrahabr&utm_medium=rss)
+- [Пять багов в функции, которая переводит ошибки нейросетей на человеческий](https://habr.com/ru/articles/1122712/?utm_campaign=1122712&utm_source=habrahabr&utm_medium=rss)
+- [STM32 + ESP32 + AI. Как я изобретал имитатор автомобильного ЭБУ со встроенным модулем диагностики на базе ИИ](https://habr.com/ru/articles/1122718/?utm_campaign=1122718&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
