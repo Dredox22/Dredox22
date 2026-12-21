@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Невозможная симметрия: как собрать идеальный русский квадрат SATOR &lpar;5×5&rpar; с TTR = 100% и без единого выдуманного слова](https://habr.com/ru/articles/1122772/?utm_campaign=1122772&utm_source=habrahabr&utm_medium=rss)
-- [От 1,28 квинтиллиона комбинаций к абсолютному нулю повторов: как я написал поэму из 1 198 слов и побил мировой рекорд](https://habr.com/ru/articles/1122762/?utm_campaign=1122762&utm_source=habrahabr&utm_medium=rss)
-- [Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?](https://habr.com/ru/articles/1122756/?utm_campaign=1122756&utm_source=habrahabr&utm_medium=rss)
-- [8.8.8.8 из России: NXDOMAIN на YouTube и WhatsApp приходит от MSK-IX](https://habr.com/ru/articles/1122314/?utm_campaign=1122314&utm_source=habrahabr&utm_medium=rss)
-- [Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу](https://habr.com/ru/articles/1122746/?utm_campaign=1122746&utm_source=habrahabr&utm_medium=rss)
+- [Prosoft REGUL: что внутри прошивки отечественного ПЛК](https://habr.com/ru/articles/1122302/?utm_campaign=1122302&utm_source=habrahabr&utm_medium=rss)
+- [Представлен проект «There’s a ust alternative for that» — каталог аналогов приложений на Rust](https://habr.com/ru/articles/1122686/?utm_campaign=1122686&utm_source=habrahabr&utm_medium=rss)
+- [От суверенной модели к суверенному ПО: можно ли считать отечественным код, написанный Claude?](https://habr.com/ru/articles/1122716/?utm_campaign=1122716&utm_source=habrahabr&utm_medium=rss)
+- [Как экономить токены в Codex с помощью AGENTS.md и ripgrep &lpar;−12,4% кредитов на одной задаче&rpar;](https://habr.com/ru/articles/1122800/?utm_campaign=1122800&utm_source=habrahabr&utm_medium=rss)
+- [Релиз языка программирования Mojo 1.3](https://habr.com/ru/articles/1122672/?utm_campaign=1122672&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
