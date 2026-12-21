@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Как тестовый двойник скрывает дублирование ссылок после тайм-аута Telegram Bot API](https://habr.com/ru/articles/1123062/?utm_campaign=1123062&utm_source=habrahabr&utm_medium=rss)
-- [Бесплатный дебаг на проде без деплоя](https://habr.com/ru/companies/cian/articles/1123028/?utm_campaign=1123028&utm_source=habrahabr&utm_medium=rss)
-- [ИИ уже смотрит на нас как на муравьёв? Проверим, насколько близок сверхразум?](https://habr.com/ru/articles/1123046/?utm_campaign=1123046&utm_source=habrahabr&utm_medium=rss)
-- [Как выбрать архитектуру LLM-продукта: гайд](https://habr.com/ru/companies/alfa/articles/1122982/?utm_campaign=1122982&utm_source=habrahabr&utm_medium=rss)
-- [Почему центр клетки H3 попадает в соседний тайл и как это влияет на загрузку карты](https://habr.com/ru/articles/1123040/?utm_campaign=1123040&utm_source=habrahabr&utm_medium=rss)
+- [Реверс-инжиниринг китайского canbox, или как достать загрузчик, не снимая RDP1](https://habr.com/ru/articles/1123318/?utm_campaign=1123318&utm_source=habrahabr&utm_medium=rss)
+- [Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта](https://habr.com/ru/articles/1123310/?utm_campaign=1123310&utm_source=habrahabr&utm_medium=rss)
+- [Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику -, 0, + в физику и ИИ](https://habr.com/ru/articles/1123306/?utm_campaign=1123306&utm_source=habrahabr&utm_medium=rss)
+- [Как я создавал Телеграм бота по закону](https://habr.com/ru/articles/1112938/?utm_campaign=1112938&utm_source=habrahabr&utm_medium=rss)
+- [Три одинаковые копии файла на Mac. Откуда у одной из них 16 КиБ?](https://habr.com/ru/articles/1123284/?utm_campaign=1123284&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
