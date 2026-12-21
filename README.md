@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Prosoft REGUL: что внутри прошивки отечественного ПЛК](https://habr.com/ru/articles/1122302/?utm_campaign=1122302&utm_source=habrahabr&utm_medium=rss)
-- [Представлен проект «There’s a ust alternative for that» — каталог аналогов приложений на Rust](https://habr.com/ru/articles/1122686/?utm_campaign=1122686&utm_source=habrahabr&utm_medium=rss)
-- [От суверенной модели к суверенному ПО: можно ли считать отечественным код, написанный Claude?](https://habr.com/ru/articles/1122716/?utm_campaign=1122716&utm_source=habrahabr&utm_medium=rss)
-- [Как экономить токены в Codex с помощью AGENTS.md и ripgrep &lpar;−12,4% кредитов на одной задаче&rpar;](https://habr.com/ru/articles/1122800/?utm_campaign=1122800&utm_source=habrahabr&utm_medium=rss)
-- [Релиз языка программирования Mojo 1.3](https://habr.com/ru/articles/1122672/?utm_campaign=1122672&utm_source=habrahabr&utm_medium=rss)
+- [Как тестовый двойник скрывает дублирование ссылок после тайм-аута Telegram Bot API](https://habr.com/ru/articles/1123062/?utm_campaign=1123062&utm_source=habrahabr&utm_medium=rss)
+- [Бесплатный дебаг на проде без деплоя](https://habr.com/ru/companies/cian/articles/1123028/?utm_campaign=1123028&utm_source=habrahabr&utm_medium=rss)
+- [ИИ уже смотрит на нас как на муравьёв? Проверим, насколько близок сверхразум?](https://habr.com/ru/articles/1123046/?utm_campaign=1123046&utm_source=habrahabr&utm_medium=rss)
+- [Как выбрать архитектуру LLM-продукта: гайд](https://habr.com/ru/companies/alfa/articles/1122982/?utm_campaign=1122982&utm_source=habrahabr&utm_medium=rss)
+- [Почему центр клетки H3 попадает в соседний тайл и как это влияет на загрузку карты](https://habr.com/ru/articles/1123040/?utm_campaign=1123040&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
