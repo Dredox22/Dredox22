@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Реверс-инжиниринг китайского canbox, или как достать загрузчик, не снимая RDP1](https://habr.com/ru/articles/1123318/?utm_campaign=1123318&utm_source=habrahabr&utm_medium=rss)
-- [Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта](https://habr.com/ru/articles/1123310/?utm_campaign=1123310&utm_source=habrahabr&utm_medium=rss)
-- [Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику -, 0, + в физику и ИИ](https://habr.com/ru/articles/1123306/?utm_campaign=1123306&utm_source=habrahabr&utm_medium=rss)
-- [Как я создавал Телеграм бота по закону](https://habr.com/ru/articles/1112938/?utm_campaign=1112938&utm_source=habrahabr&utm_medium=rss)
-- [Три одинаковые копии файла на Mac. Откуда у одной из них 16 КиБ?](https://habr.com/ru/articles/1123284/?utm_campaign=1123284&utm_source=habrahabr&utm_medium=rss)
+- [Релиз KillerPDF 2.0.0 — редактора PDF с открытым исходным кодом для Windows 10/11, а теперь и для Linux и Android](https://habr.com/ru/articles/1122970/?utm_campaign=1122970&utm_source=habrahabr&utm_medium=rss)
+- [Вышло обновление открытого видеотранскодера HandBrake 1.12.0](https://habr.com/ru/articles/1123132/?utm_campaign=1123132&utm_source=habrahabr&utm_medium=rss)
+- [Диск тот же, а p95 у fsync отличается в 58 раз. Как два процесса делят журнал ext4 в Linux](https://habr.com/ru/articles/1123338/?utm_campaign=1123338&utm_source=habrahabr&utm_medium=rss)
+- [Поставщик поднял цену на 15%. Как проверить его аргументы и не потерять маржу](https://habr.com/ru/articles/1123342/?utm_campaign=1123342&utm_source=habrahabr&utm_medium=rss)
+- [HeimdallOS v1.15.0-heimdall.3: перезагрузка с ограничением по времени и VEX в каждом релизе](https://habr.com/ru/articles/1123334/?utm_campaign=1123334&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
