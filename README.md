@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Релиз KillerPDF 2.0.0 — редактора PDF с открытым исходным кодом для Windows 10/11, а теперь и для Linux и Android](https://habr.com/ru/articles/1122970/?utm_campaign=1122970&utm_source=habrahabr&utm_medium=rss)
-- [Вышло обновление открытого видеотранскодера HandBrake 1.12.0](https://habr.com/ru/articles/1123132/?utm_campaign=1123132&utm_source=habrahabr&utm_medium=rss)
-- [Диск тот же, а p95 у fsync отличается в 58 раз. Как два процесса делят журнал ext4 в Linux](https://habr.com/ru/articles/1123338/?utm_campaign=1123338&utm_source=habrahabr&utm_medium=rss)
-- [Поставщик поднял цену на 15%. Как проверить его аргументы и не потерять маржу](https://habr.com/ru/articles/1123342/?utm_campaign=1123342&utm_source=habrahabr&utm_medium=rss)
-- [HeimdallOS v1.15.0-heimdall.3: перезагрузка с ограничением по времени и VEX в каждом релизе](https://habr.com/ru/articles/1123334/?utm_campaign=1123334&utm_source=habrahabr&utm_medium=rss)
+- [AirNox Wallet: mass adoption security](https://habr.com/ru/articles/1123348/?utm_campaign=1123348&utm_source=habrahabr&utm_medium=rss)
+- [OpenAI ослабляет ограничения, Microsoft критикует ИИ-лаборатории, а исследователь Google призывает притормозить](https://habr.com/ru/companies/speshu_ai/articles/1123506/?utm_campaign=1123506&utm_source=habrahabr&utm_medium=rss)
+- [Slack как пульт управления локальными LLM: прикрутил бота к своему Go-лаунчеру](https://habr.com/ru/articles/1123502/?utm_campaign=1123502&utm_source=habrahabr&utm_medium=rss)
+- [От требований до релиза: как мы объединили AI,.NET и многоступенчатое тестирование банковской платформы](https://habr.com/ru/companies/alfa/articles/1123042/?utm_campaign=1123042&utm_source=habrahabr&utm_medium=rss)
+- [Обновились на Node 26 — и fetch молча пошёл мимо прокси](https://habr.com/ru/articles/1123500/?utm_campaign=1123500&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
