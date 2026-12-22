@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [AirNox Wallet: mass adoption security](https://habr.com/ru/articles/1123348/?utm_campaign=1123348&utm_source=habrahabr&utm_medium=rss)
-- [OpenAI ослабляет ограничения, Microsoft критикует ИИ-лаборатории, а исследователь Google призывает притормозить](https://habr.com/ru/companies/speshu_ai/articles/1123506/?utm_campaign=1123506&utm_source=habrahabr&utm_medium=rss)
-- [Slack как пульт управления локальными LLM: прикрутил бота к своему Go-лаунчеру](https://habr.com/ru/articles/1123502/?utm_campaign=1123502&utm_source=habrahabr&utm_medium=rss)
-- [От требований до релиза: как мы объединили AI,.NET и многоступенчатое тестирование банковской платформы](https://habr.com/ru/companies/alfa/articles/1123042/?utm_campaign=1123042&utm_source=habrahabr&utm_medium=rss)
-- [Обновились на Node 26 — и fetch молча пошёл мимо прокси](https://habr.com/ru/articles/1123500/?utm_campaign=1123500&utm_source=habrahabr&utm_medium=rss)
+- [Как запустить программу для чужого процессора: ARM внутри ESP32 и 568 приложений Flipper Zero](https://habr.com/ru/articles/1123778/?utm_campaign=1123778&utm_source=habrahabr&utm_medium=rss)
+- [Справится ли YADRO с фабрикой ЦОД? Вскрываем «золотую скорлупку» коммутаторов KORNFELD D-серии](https://habr.com/ru/companies/k2tech/articles/1123654/?utm_campaign=1123654&utm_source=habrahabr&utm_medium=rss)
+- [Приключение на 20 минут: как мы разрабатывали Ленту активности Друзей на карте](https://habr.com/ru/companies/2gis/articles/1123112/?utm_campaign=1123112&utm_source=habrahabr&utm_medium=rss)
+- [Пароль недели: как бот с четырёх адресов неделю проверяет одну учётку](https://habr.com/ru/articles/1123748/?utm_campaign=1123748&utm_source=habrahabr&utm_medium=rss)
+- [502 — это не отказ](https://habr.com/ru/articles/1123742/?utm_campaign=1123742&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
