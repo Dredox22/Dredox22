@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Как запустить программу для чужого процессора: ARM внутри ESP32 и 568 приложений Flipper Zero](https://habr.com/ru/articles/1123778/?utm_campaign=1123778&utm_source=habrahabr&utm_medium=rss)
-- [Справится ли YADRO с фабрикой ЦОД? Вскрываем «золотую скорлупку» коммутаторов KORNFELD D-серии](https://habr.com/ru/companies/k2tech/articles/1123654/?utm_campaign=1123654&utm_source=habrahabr&utm_medium=rss)
-- [Приключение на 20 минут: как мы разрабатывали Ленту активности Друзей на карте](https://habr.com/ru/companies/2gis/articles/1123112/?utm_campaign=1123112&utm_source=habrahabr&utm_medium=rss)
-- [Пароль недели: как бот с четырёх адресов неделю проверяет одну учётку](https://habr.com/ru/articles/1123748/?utm_campaign=1123748&utm_source=habrahabr&utm_medium=rss)
-- [502 — это не отказ](https://habr.com/ru/articles/1123742/?utm_campaign=1123742&utm_source=habrahabr&utm_medium=rss)
+- [«Там одну цифру поменять». Как мы чинили свою CMS на сайте архитектурного бюро](https://habr.com/ru/articles/1123870/?utm_campaign=1123870&utm_source=habrahabr&utm_medium=rss)
+- [Фонд Eclipse заявил, что в его реестре нет данных о составе 96% выпускаемых продуктов](https://habr.com/ru/companies/codescoring/articles/1123868/?utm_campaign=1123868&utm_source=habrahabr&utm_medium=rss)
+- [10 000 отверстий за 0,3 секунды. Как я начал разрабатывать собственную CAD-систему](https://habr.com/ru/articles/1123864/?utm_campaign=1123864&utm_source=habrahabr&utm_medium=rss)
+- [Чем читать старинные документы: декабрьские модели](https://habr.com/ru/articles/1123860/?utm_campaign=1123860&utm_source=habrahabr&utm_medium=rss)
+- [Когда камни начинают говорить: GEOINT‑расследование](https://habr.com/ru/articles/1123862/?utm_campaign=1123862&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
