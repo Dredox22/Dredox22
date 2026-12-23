@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Релиз открытого мультиплатформенного XMPP-клиента Psi 2.0](https://habr.com/ru/articles/1123364/?utm_campaign=1123364&utm_source=habrahabr&utm_medium=rss)
-- [Выпуск GnuCash 5.18](https://habr.com/ru/articles/1123380/?utm_campaign=1123380&utm_source=habrahabr&utm_medium=rss)
-- [От агента к системе, или почему проваливается агентная автоматизация](https://habr.com/ru/articles/1123890/?utm_campaign=1123890&utm_source=habrahabr&utm_medium=rss)
-- [Что теряет детектор морского мусора, когда мы убираем одиночные пиксели](https://habr.com/ru/articles/1123878/?utm_campaign=1123878&utm_source=habrahabr&utm_medium=rss)
-- [«Там одну цифру поменять». Как мы чинили свою CMS на сайте архитектурного бюро](https://habr.com/ru/articles/1123870/?utm_campaign=1123870&utm_source=habrahabr&utm_medium=rss)
+- [Yandex не так хорош, как себя презентует](https://habr.com/ru/articles/1124108/?utm_campaign=1124108&utm_source=habrahabr&utm_medium=rss)
+- [API-first: как мы перестали ждать друг друга благодаря кодогенерации](https://habr.com/ru/companies/rwb/articles/1094932/?utm_campaign=1094932&utm_source=habrahabr&utm_medium=rss)
+- [Маркировка и настройка касс – новые заказы на Бирже заказов Инфостарта](https://habr.com/ru/companies/infostart/articles/1124110/?utm_campaign=1124110&utm_source=habrahabr&utm_medium=rss)
+- [«Там нейросеть всё посчитает». Или как я почти полгода разрабатывала систему прогнозирования закупок](https://habr.com/ru/articles/1124106/?utm_campaign=1124106&utm_source=habrahabr&utm_medium=rss)
+- [Как устроен сайт с рекламой «волшебного снадобья для восстановления зрения»](https://habr.com/ru/articles/1124098/?utm_campaign=1124098&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
