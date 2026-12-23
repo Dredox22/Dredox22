@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Как мы залезли внутрь rustc_driver, чтобы ловить архитектурный слоп после ИИ-агентов](https://habr.com/ru/articles/1124386/?utm_campaign=1124386&utm_source=habrahabr&utm_medium=rss)
-- [Культовая головоломка, созданная инженером из России](https://habr.com/ru/articles/1122590/?utm_campaign=1122590&utm_source=habrahabr&utm_medium=rss)
-- [Плеер, который слушает: on‑device ML в музыкальном приложении](https://habr.com/ru/articles/1124384/?utm_campaign=1124384&utm_source=habrahabr&utm_medium=rss)
-- [Как перестали терять лиды: конвейер приёмки на двух микросервисах и RabbitMQ](https://habr.com/ru/articles/1124156/?utm_campaign=1124156&utm_source=habrahabr&utm_medium=rss)
-- [Зарубежный трафик могут ограничить. Ваш сайт к этому готов?](https://habr.com/ru/articles/1124380/?utm_campaign=1124380&utm_source=habrahabr&utm_medium=rss)
+- [TriarbTrader](https://habr.com/ru/articles/1124460/?utm_campaign=1124460&utm_source=habrahabr&utm_medium=rss)
+- [Итоги года + банк + ИИ. Так можно?](https://habr.com/ru/articles/1124458/?utm_campaign=1124458&utm_source=habrahabr&utm_medium=rss)
+- [Эволюция в браузере: как я написал генетический алгоритм, который рисует картины из 150 треугольников в одном HTML‑файле](https://habr.com/ru/articles/1124454/?utm_campaign=1124454&utm_source=habrahabr&utm_medium=rss)
+- [Бэкпорт DOSBox 0.50 на Windows NT 3.1 c помощью deepseek в начале года](https://habr.com/ru/articles/1124446/?utm_campaign=1124446&utm_source=habrahabr&utm_medium=rss)
+- [Взлом рецептов через индекс Жаккара: как я собрал в одном HTML‑файле граф для поиска идеальных пар продуктов](https://habr.com/ru/articles/1124450/?utm_campaign=1124450&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
