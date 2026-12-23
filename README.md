@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
+- [Релиз открытого мультиплатформенного XMPP-клиента Psi 2.0](https://habr.com/ru/articles/1123364/?utm_campaign=1123364&utm_source=habrahabr&utm_medium=rss)
+- [Выпуск GnuCash 5.18](https://habr.com/ru/articles/1123380/?utm_campaign=1123380&utm_source=habrahabr&utm_medium=rss)
+- [От агента к системе, или почему проваливается агентная автоматизация](https://habr.com/ru/articles/1123890/?utm_campaign=1123890&utm_source=habrahabr&utm_medium=rss)
+- [Что теряет детектор морского мусора, когда мы убираем одиночные пиксели](https://habr.com/ru/articles/1123878/?utm_campaign=1123878&utm_source=habrahabr&utm_medium=rss)
 - [«Там одну цифру поменять». Как мы чинили свою CMS на сайте архитектурного бюро](https://habr.com/ru/articles/1123870/?utm_campaign=1123870&utm_source=habrahabr&utm_medium=rss)
-- [Фонд Eclipse заявил, что в его реестре нет данных о составе 96% выпускаемых продуктов](https://habr.com/ru/companies/codescoring/articles/1123868/?utm_campaign=1123868&utm_source=habrahabr&utm_medium=rss)
-- [10 000 отверстий за 0,3 секунды. Как я начал разрабатывать собственную CAD-систему](https://habr.com/ru/articles/1123864/?utm_campaign=1123864&utm_source=habrahabr&utm_medium=rss)
-- [Чем читать старинные документы: декабрьские модели](https://habr.com/ru/articles/1123860/?utm_campaign=1123860&utm_source=habrahabr&utm_medium=rss)
-- [Когда камни начинают говорить: GEOINT‑расследование](https://habr.com/ru/articles/1123862/?utm_campaign=1123862&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
