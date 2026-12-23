@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Yandex не так хорош, как себя презентует](https://habr.com/ru/articles/1124108/?utm_campaign=1124108&utm_source=habrahabr&utm_medium=rss)
-- [API-first: как мы перестали ждать друг друга благодаря кодогенерации](https://habr.com/ru/companies/rwb/articles/1094932/?utm_campaign=1094932&utm_source=habrahabr&utm_medium=rss)
-- [Маркировка и настройка касс – новые заказы на Бирже заказов Инфостарта](https://habr.com/ru/companies/infostart/articles/1124110/?utm_campaign=1124110&utm_source=habrahabr&utm_medium=rss)
-- [«Там нейросеть всё посчитает». Или как я почти полгода разрабатывала систему прогнозирования закупок](https://habr.com/ru/articles/1124106/?utm_campaign=1124106&utm_source=habrahabr&utm_medium=rss)
-- [Как устроен сайт с рекламой «волшебного снадобья для восстановления зрения»](https://habr.com/ru/articles/1124098/?utm_campaign=1124098&utm_source=habrahabr&utm_medium=rss)
+- [Как мы залезли внутрь rustc_driver, чтобы ловить архитектурный слоп после ИИ-агентов](https://habr.com/ru/articles/1124386/?utm_campaign=1124386&utm_source=habrahabr&utm_medium=rss)
+- [Культовая головоломка, созданная инженером из России](https://habr.com/ru/articles/1122590/?utm_campaign=1122590&utm_source=habrahabr&utm_medium=rss)
+- [Плеер, который слушает: on‑device ML в музыкальном приложении](https://habr.com/ru/articles/1124384/?utm_campaign=1124384&utm_source=habrahabr&utm_medium=rss)
+- [Как перестали терять лиды: конвейер приёмки на двух микросервисах и RabbitMQ](https://habr.com/ru/articles/1124156/?utm_campaign=1124156&utm_source=habrahabr&utm_medium=rss)
+- [Зарубежный трафик могут ограничить. Ваш сайт к этому готов?](https://habr.com/ru/articles/1124380/?utm_campaign=1124380&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
