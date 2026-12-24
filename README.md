@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Когда startTransition снижает INP в React, а когда пора уменьшить DOM](https://habr.com/ru/articles/1124560/?utm_campaign=1124560&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] ИИ ускорил разработку, но обострил её главную проблему](https://habr.com/ru/companies/otus/articles/1124514/?utm_campaign=1124514&utm_source=habrahabr&utm_medium=rss)
-- [Язык T: искусственный язык с синтаксисом C++ для однозначного общения человека и ИИ](https://habr.com/ru/articles/1124880/?utm_campaign=1124880&utm_source=habrahabr&utm_medium=rss)
-- [Как запас в 1 ГБ на карту замедлил модель почти вдвое](https://habr.com/ru/articles/1124878/?utm_campaign=1124878&utm_source=habrahabr&utm_medium=rss)
-- [Бесшовная петля, 0,7 мс и 7 нейросетей: сердце города для ИИ-агентов](https://habr.com/ru/articles/1124870/?utm_campaign=1124870&utm_source=habrahabr&utm_medium=rss)
+- [Глобальное решение покоординатно монотонных систем нелинейных уравнений](https://habr.com/ru/articles/1124924/?utm_campaign=1124924&utm_source=habrahabr&utm_medium=rss)
+- [Как переезд в Америку может обойтись ещё в $700: история одного АЛМАГ+](https://habr.com/ru/articles/1124922/?utm_campaign=1124922&utm_source=habrahabr&utm_medium=rss)
+- [Предновогодний предрелиз: Eel, упрощённый питон для BEAM](https://habr.com/ru/articles/1124400/?utm_campaign=1124400&utm_source=habrahabr&utm_medium=rss)
+- [Как в ChatGPT Pro от $100 генерировать изображения без расхода основного лимита и активировать бесплатные API‑кредиты](https://habr.com/ru/articles/1124890/?utm_campaign=1124890&utm_source=habrahabr&utm_medium=rss)
+- [Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня](https://habr.com/ru/articles/1124902/?utm_campaign=1124902&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
