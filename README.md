@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Вышло обновление дистрибутива MX Linux 25.4 &lpar;Infinity&rpar; на базе Debian 13.8 и Linux 7.3](https://habr.com/ru/articles/1123952/?utm_campaign=1123952&utm_source=habrahabr&utm_medium=rss)
-- [Почему два воркера в PostgreSQL получают одну задачу через UPDATE RETURNING](https://habr.com/ru/articles/1123192/?utm_campaign=1123192&utm_source=habrahabr&utm_medium=rss)
-- [Как мы перенесли 3D-сегментацию нижнечелюстного канала на iPhone без ML-команды](https://habr.com/ru/companies/simbirsoft/articles/1123896/?utm_campaign=1123896&utm_source=habrahabr&utm_medium=rss)
-- [Microsoft представила второй выпуск открытого проекта Litebox — безопасной ОС в форме библиотеки &lpar;Library OS&rpar;](https://habr.com/ru/articles/1124032/?utm_campaign=1124032&utm_source=habrahabr&utm_medium=rss)
-- [Мне постоянно нужно все обновлять. Одна программа вместо winget, brew, apt и GitHub](https://habr.com/ru/articles/1124470/?utm_campaign=1124470&utm_source=habrahabr&utm_medium=rss)
+- [Как мы заменили Jira в поддержке на LLM-агента и что из этого вышло за первый месяц](https://habr.com/ru/articles/1124672/?utm_campaign=1124672&utm_source=habrahabr&utm_medium=rss)
+- [Стабильная ИТ-инфраструктура во время праздников: чек-лист для облака](https://habr.com/ru/companies/selectel/articles/1123666/?utm_campaign=1123666&utm_source=habrahabr&utm_medium=rss)
+- [На заводе нет Ctrl+Z](https://habr.com/ru/companies/severstal/articles/1124698/?utm_campaign=1124698&utm_source=habrahabr&utm_medium=rss)
+- [BlueVoice TTS: от браузерного WebGPU к системной Android-озвучке через Vulkan](https://habr.com/ru/articles/1124718/?utm_campaign=1124718&utm_source=habrahabr&utm_medium=rss)
+- [Кто взломает ваш пайплайн? Моделирование угроз, о которых все забывают. Часть 3](https://habr.com/ru/companies/ussc/articles/1124716/?utm_campaign=1124716&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
