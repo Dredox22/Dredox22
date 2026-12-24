@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [TriarbTrader](https://habr.com/ru/articles/1124460/?utm_campaign=1124460&utm_source=habrahabr&utm_medium=rss)
-- [Итоги года + банк + ИИ. Так можно?](https://habr.com/ru/articles/1124458/?utm_campaign=1124458&utm_source=habrahabr&utm_medium=rss)
-- [Эволюция в браузере: как я написал генетический алгоритм, который рисует картины из 150 треугольников в одном HTML‑файле](https://habr.com/ru/articles/1124454/?utm_campaign=1124454&utm_source=habrahabr&utm_medium=rss)
-- [Бэкпорт DOSBox 0.50 на Windows NT 3.1 c помощью deepseek в начале года](https://habr.com/ru/articles/1124446/?utm_campaign=1124446&utm_source=habrahabr&utm_medium=rss)
-- [Взлом рецептов через индекс Жаккара: как я собрал в одном HTML‑файле граф для поиска идеальных пар продуктов](https://habr.com/ru/articles/1124450/?utm_campaign=1124450&utm_source=habrahabr&utm_medium=rss)
+- [Вышло обновление дистрибутива MX Linux 25.4 &lpar;Infinity&rpar; на базе Debian 13.8 и Linux 7.3](https://habr.com/ru/articles/1123952/?utm_campaign=1123952&utm_source=habrahabr&utm_medium=rss)
+- [Почему два воркера в PostgreSQL получают одну задачу через UPDATE RETURNING](https://habr.com/ru/articles/1123192/?utm_campaign=1123192&utm_source=habrahabr&utm_medium=rss)
+- [Как мы перенесли 3D-сегментацию нижнечелюстного канала на iPhone без ML-команды](https://habr.com/ru/companies/simbirsoft/articles/1123896/?utm_campaign=1123896&utm_source=habrahabr&utm_medium=rss)
+- [Microsoft представила второй выпуск открытого проекта Litebox — безопасной ОС в форме библиотеки &lpar;Library OS&rpar;](https://habr.com/ru/articles/1124032/?utm_campaign=1124032&utm_source=habrahabr&utm_medium=rss)
+- [Мне постоянно нужно все обновлять. Одна программа вместо winget, brew, apt и GitHub](https://habr.com/ru/articles/1124470/?utm_campaign=1124470&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
