@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
+- [Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок](https://habr.com/ru/articles/1125372/?utm_campaign=1125372&utm_source=habrahabr&utm_medium=rss)
+- [Как я сделал безопасное превью для электронных документов](https://habr.com/ru/articles/1125364/?utm_campaign=1125364&utm_source=habrahabr&utm_medium=rss)
+- [SpaceWeb &lpar;ГК «Рунити»&rpar; сообщила о попытке внешней атаки на почтовый хостинг](https://habr.com/ru/articles/1125360/?utm_campaign=1125360&utm_source=habrahabr&utm_medium=rss)
+- [Алеметрия. От исследования интерпретаций ИИ к контролю обоснованности выводов](https://habr.com/ru/articles/1125356/?utm_campaign=1125356&utm_source=habrahabr&utm_medium=rss)
 - [Кто не умеет зарабатывать на опен сорсе, обязательно проиграет &lpar;а может, и нет&rpar;](https://habr.com/ru/companies/aenix/articles/1125322/?utm_campaign=1125322&utm_source=habrahabr&utm_medium=rss)
-- [Один лишний байт. Откуда Lean 4 берёт гипотезу индукции?](https://habr.com/ru/articles/1125320/?utm_campaign=1125320&utm_source=habrahabr&utm_medium=rss)
-- [Не доверяй одному вызову LLM: кворум vision-моделей и автопроверка в ReAct-пайплайн](https://habr.com/ru/articles/1125298/?utm_campaign=1125298&utm_source=habrahabr&utm_medium=rss)
-- [[52.2026] Обзор новых правил безопасности в пакетных индексах и менеджерах](https://habr.com/ru/companies/codescoring/articles/1125314/?utm_campaign=1125314&utm_source=habrahabr&utm_medium=rss)
-- [Сравнительный анализ кроссплатформенных MQTT-библиотек и разработка собственного решения с поддержкой ОС Аврора](https://habr.com/ru/articles/1125310/?utm_campaign=1125310&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
