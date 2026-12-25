@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Кастинг нейросетей для 1С: семь моделей без VPN на одной задаче](https://habr.com/ru/articles/1125136/?utm_campaign=1125136&utm_source=habrahabr&utm_medium=rss)
-- [Как я вырастил прогрессбар как котика](https://habr.com/ru/companies/T1Holding/articles/1125080/?utm_campaign=1125080&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] Интернет стремительно движется к киберконфликтному «аду»](https://habr.com/ru/companies/speshu_ai/articles/1125122/?utm_campaign=1125122&utm_source=habrahabr&utm_medium=rss)
-- [Почему бы просто не нажать RESET? Разбираем гипотезу Черни без греческих букв и магии](https://habr.com/ru/articles/1123950/?utm_campaign=1123950&utm_source=habrahabr&utm_medium=rss)
-- [Я вскрыл квантовый анализатор: диагноз ставят часы компьютера](https://habr.com/ru/articles/1125108/?utm_campaign=1125108&utm_source=habrahabr&utm_medium=rss)
+- [Кто не умеет зарабатывать на опен сорсе, обязательно проиграет &lpar;а может, и нет&rpar;](https://habr.com/ru/companies/aenix/articles/1125322/?utm_campaign=1125322&utm_source=habrahabr&utm_medium=rss)
+- [Один лишний байт. Откуда Lean 4 берёт гипотезу индукции?](https://habr.com/ru/articles/1125320/?utm_campaign=1125320&utm_source=habrahabr&utm_medium=rss)
+- [Не доверяй одному вызову LLM: кворум vision-моделей и автопроверка в ReAct-пайплайн](https://habr.com/ru/articles/1125298/?utm_campaign=1125298&utm_source=habrahabr&utm_medium=rss)
+- [[52.2026] Обзор новых правил безопасности в пакетных индексах и менеджерах](https://habr.com/ru/companies/codescoring/articles/1125314/?utm_campaign=1125314&utm_source=habrahabr&utm_medium=rss)
+- [Сравнительный анализ кроссплатформенных MQTT-библиотек и разработка собственного решения с поддержкой ОС Аврора](https://habr.com/ru/articles/1125310/?utm_campaign=1125310&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
