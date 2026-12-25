@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Релиз Darktable 5.8 — открытого графического редактора для обработки фотографий в формате RAW](https://habr.com/ru/articles/1124488/?utm_campaign=1124488&utm_source=habrahabr&utm_medium=rss)
-- [Мониторинг с тремя исходами: почему проверка молчала 48 дней и что показал прогон журнала заново](https://habr.com/ru/articles/1124930/?utm_campaign=1124930&utm_source=habrahabr&utm_medium=rss)
-- [Как плоская карта на Flutter стала объёмной, а машинка на ней иногда превращается в истребитель](https://habr.com/ru/articles/1124926/?utm_campaign=1124926&utm_source=habrahabr&utm_medium=rss)
-- [Глобальное решение покоординатно монотонных систем нелинейных уравнений](https://habr.com/ru/articles/1124924/?utm_campaign=1124924&utm_source=habrahabr&utm_medium=rss)
-- [Как переезд в Америку может обойтись ещё в $700: история одного АЛМАГ+](https://habr.com/ru/articles/1124922/?utm_campaign=1124922&utm_source=habrahabr&utm_medium=rss)
+- [Кастинг нейросетей для 1С: семь моделей без VPN на одной задаче](https://habr.com/ru/articles/1125136/?utm_campaign=1125136&utm_source=habrahabr&utm_medium=rss)
+- [Как я вырастил прогрессбар как котика](https://habr.com/ru/companies/T1Holding/articles/1125080/?utm_campaign=1125080&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Интернет стремительно движется к киберконфликтному «аду»](https://habr.com/ru/companies/speshu_ai/articles/1125122/?utm_campaign=1125122&utm_source=habrahabr&utm_medium=rss)
+- [Почему бы просто не нажать RESET? Разбираем гипотезу Черни без греческих букв и магии](https://habr.com/ru/articles/1123950/?utm_campaign=1123950&utm_source=habrahabr&utm_medium=rss)
+- [Я вскрыл квантовый анализатор: диагноз ставят часы компьютера](https://habr.com/ru/articles/1125108/?utm_campaign=1125108&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
