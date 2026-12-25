@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
+- [Релиз Darktable 5.8 — открытого графического редактора для обработки фотографий в формате RAW](https://habr.com/ru/articles/1124488/?utm_campaign=1124488&utm_source=habrahabr&utm_medium=rss)
+- [Мониторинг с тремя исходами: почему проверка молчала 48 дней и что показал прогон журнала заново](https://habr.com/ru/articles/1124930/?utm_campaign=1124930&utm_source=habrahabr&utm_medium=rss)
+- [Как плоская карта на Flutter стала объёмной, а машинка на ней иногда превращается в истребитель](https://habr.com/ru/articles/1124926/?utm_campaign=1124926&utm_source=habrahabr&utm_medium=rss)
 - [Глобальное решение покоординатно монотонных систем нелинейных уравнений](https://habr.com/ru/articles/1124924/?utm_campaign=1124924&utm_source=habrahabr&utm_medium=rss)
 - [Как переезд в Америку может обойтись ещё в $700: история одного АЛМАГ+](https://habr.com/ru/articles/1124922/?utm_campaign=1124922&utm_source=habrahabr&utm_medium=rss)
-- [Предновогодний предрелиз: Eel, упрощённый питон для BEAM](https://habr.com/ru/articles/1124400/?utm_campaign=1124400&utm_source=habrahabr&utm_medium=rss)
-- [Как в ChatGPT Pro от $100 генерировать изображения без расхода основного лимита и активировать бесплатные API‑кредиты](https://habr.com/ru/articles/1124890/?utm_campaign=1124890&utm_source=habrahabr&utm_medium=rss)
-- [Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня](https://habr.com/ru/articles/1124902/?utm_campaign=1124902&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
