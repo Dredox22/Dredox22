@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Видимость в ответах LLM: как модель находит источники и что считать попаданием](https://habr.com/ru/articles/1125512/?utm_campaign=1125512&utm_source=habrahabr&utm_medium=rss)
-- [Три браузера, три клавиатуры и три гигабайта Яндекса на новом телефоне](https://habr.com/ru/articles/1125504/?utm_campaign=1125504&utm_source=habrahabr&utm_medium=rss)
-- [Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов](https://habr.com/ru/articles/1125490/?utm_campaign=1125490&utm_source=habrahabr&utm_medium=rss)
-- [Как проверить схему бизнес-процесса после ИИ. Почему 100 % покрытия мало](https://habr.com/ru/articles/1123058/?utm_campaign=1123058&utm_source=habrahabr&utm_medium=rss)
-- [Зачем мы написали свой «Стенограф», если сервисов для расшифровки и так полно](https://habr.com/ru/companies/amiga_ru/articles/1125494/?utm_campaign=1125494&utm_source=habrahabr&utm_medium=rss)
+- [Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц](https://habr.com/ru/articles/1125546/?utm_campaign=1125546&utm_source=habrahabr&utm_medium=rss)
+- [Полная функция Кеплера: как закон движения планет превращает пилу в меандр](https://habr.com/ru/articles/1125456/?utm_campaign=1125456&utm_source=habrahabr&utm_medium=rss)
+- [Куда исчезли 444 байта?](https://habr.com/ru/articles/1125540/?utm_campaign=1125540&utm_source=habrahabr&utm_medium=rss)
+- [Световой будильник из дешёвого китайского светильника: стадия планирования](https://habr.com/ru/articles/1125538/?utm_campaign=1125538&utm_source=habrahabr&utm_medium=rss)
+- [Прошивка иглой и медной проволокой: как в 1969 году собирали память для полёта на Луну](https://habr.com/ru/articles/1125536/?utm_campaign=1125536&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
