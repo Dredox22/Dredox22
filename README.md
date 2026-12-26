@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [АЦП своими руками: преобразуем напряжение во временной интервал с помощью ПЛИС](https://habr.com/ru/articles/860926/?utm_campaign=860926&utm_source=habrahabr&utm_medium=rss)
-- [Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам](https://habr.com/ru/articles/1125398/?utm_campaign=1125398&utm_source=habrahabr&utm_medium=rss)
-- [Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок](https://habr.com/ru/articles/1125372/?utm_campaign=1125372&utm_source=habrahabr&utm_medium=rss)
-- [Как я сделал безопасное превью для электронных документов](https://habr.com/ru/articles/1125364/?utm_campaign=1125364&utm_source=habrahabr&utm_medium=rss)
-- [SpaceWeb &lpar;ГК «Рунити»&rpar; сообщила о попытке внешней атаки на почтовый хостинг](https://habr.com/ru/articles/1125360/?utm_campaign=1125360&utm_source=habrahabr&utm_medium=rss)
+- [Вайб-кодинг как нечаянный копипаст](https://habr.com/ru/articles/1125444/?utm_campaign=1125444&utm_source=habrahabr&utm_medium=rss)
+- [Одна работа, один бот: выкладываю инструкции и скиллы своих ботов](https://habr.com/ru/articles/1125434/?utm_campaign=1125434&utm_source=habrahabr&utm_medium=rss)
+- [Очередь на PostgreSQL с SKIP LOCKED. Как опоздавший воркер снял чужой резерв](https://habr.com/ru/articles/1125430/?utm_campaign=1125430&utm_source=habrahabr&utm_medium=rss)
+- [Приложение «VK Видео» скрытно появилось в AppStore под названием WatchFlow](https://habr.com/ru/articles/1125428/?utm_campaign=1125428&utm_source=habrahabr&utm_medium=rss)
+- [Я попробовал Claude на Process Forge. Но не распробовал](https://habr.com/ru/articles/1125426/?utm_campaign=1125426&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
