@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Вайб-кодинг как нечаянный копипаст](https://habr.com/ru/articles/1125444/?utm_campaign=1125444&utm_source=habrahabr&utm_medium=rss)
-- [Одна работа, один бот: выкладываю инструкции и скиллы своих ботов](https://habr.com/ru/articles/1125434/?utm_campaign=1125434&utm_source=habrahabr&utm_medium=rss)
-- [Очередь на PostgreSQL с SKIP LOCKED. Как опоздавший воркер снял чужой резерв](https://habr.com/ru/articles/1125430/?utm_campaign=1125430&utm_source=habrahabr&utm_medium=rss)
-- [Приложение «VK Видео» скрытно появилось в AppStore под названием WatchFlow](https://habr.com/ru/articles/1125428/?utm_campaign=1125428&utm_source=habrahabr&utm_medium=rss)
-- [Я попробовал Claude на Process Forge. Но не распробовал](https://habr.com/ru/articles/1125426/?utm_campaign=1125426&utm_source=habrahabr&utm_medium=rss)
+- [Видимость в ответах LLM: как модель находит источники и что считать попаданием](https://habr.com/ru/articles/1125512/?utm_campaign=1125512&utm_source=habrahabr&utm_medium=rss)
+- [Три браузера, три клавиатуры и три гигабайта Яндекса на новом телефоне](https://habr.com/ru/articles/1125504/?utm_campaign=1125504&utm_source=habrahabr&utm_medium=rss)
+- [Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов](https://habr.com/ru/articles/1125490/?utm_campaign=1125490&utm_source=habrahabr&utm_medium=rss)
+- [Как проверить схему бизнес-процесса после ИИ. Почему 100 % покрытия мало](https://habr.com/ru/articles/1123058/?utm_campaign=1123058&utm_source=habrahabr&utm_medium=rss)
+- [Зачем мы написали свой «Стенограф», если сервисов для расшифровки и так полно](https://habr.com/ru/companies/amiga_ru/articles/1125494/?utm_campaign=1125494&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
