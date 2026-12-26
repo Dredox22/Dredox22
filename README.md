@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
+- [АЦП своими руками: преобразуем напряжение во временной интервал с помощью ПЛИС](https://habr.com/ru/articles/860926/?utm_campaign=860926&utm_source=habrahabr&utm_medium=rss)
+- [Пять инженеров, больше трёхсот серверов и нулевой бюджет: зачем мы пустили ИИ к серверам](https://habr.com/ru/articles/1125398/?utm_campaign=1125398&utm_source=habrahabr&utm_medium=rss)
 - [Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок](https://habr.com/ru/articles/1125372/?utm_campaign=1125372&utm_source=habrahabr&utm_medium=rss)
 - [Как я сделал безопасное превью для электронных документов](https://habr.com/ru/articles/1125364/?utm_campaign=1125364&utm_source=habrahabr&utm_medium=rss)
 - [SpaceWeb &lpar;ГК «Рунити»&rpar; сообщила о попытке внешней атаки на почтовый хостинг](https://habr.com/ru/articles/1125360/?utm_campaign=1125360&utm_source=habrahabr&utm_medium=rss)
-- [Алеметрия. От исследования интерпретаций ИИ к контролю обоснованности выводов](https://habr.com/ru/articles/1125356/?utm_campaign=1125356&utm_source=habrahabr&utm_medium=rss)
-- [Кто не умеет зарабатывать на опен сорсе, обязательно проиграет &lpar;а может, и нет&rpar;](https://habr.com/ru/companies/aenix/articles/1125322/?utm_campaign=1125322&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
