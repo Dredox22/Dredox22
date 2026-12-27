@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Один Дед Мороз, 4 нейросети и немного о разнице в восприятии реальности…](https://habr.com/ru/articles/1125764/?utm_campaign=1125764&utm_source=habrahabr&utm_medium=rss)
-- [Почему мне так нравится не программировать?](https://habr.com/ru/companies/pt/articles/1121394/?utm_campaign=1121394&utm_source=habrahabr&utm_medium=rss)
-- [Топ-10 ошибок, найденных в Go проектах за 2026 год](https://habr.com/ru/companies/pvs-studio/articles/1125746/?utm_campaign=1125746&utm_source=habrahabr&utm_medium=rss)
-- [Две частоты одной DOS-игры: 70,0863 Гц и 14,3 МГц](https://habr.com/ru/articles/1125740/?utm_campaign=1125740&utm_source=habrahabr&utm_medium=rss)
-- [Strata + Qwen4-35b-a3b на NVIDIA GeForce RTX 3070, 8 GB](https://habr.com/ru/articles/1125736/?utm_campaign=1125736&utm_source=habrahabr&utm_medium=rss)
+- [Написание технических статей стало совершенно бессмысленным](https://habr.com/ru/articles/1125834/?utm_campaign=1125834&utm_source=habrahabr&utm_medium=rss)
+- [У истоков статанализа голосований депутатов: Дункан Макрэй и его подход](https://habr.com/ru/articles/1125832/?utm_campaign=1125832&utm_source=habrahabr&utm_medium=rss)
+- [Как я слежу за командой ИИ-агентов по выражению лица их руководителя](https://habr.com/ru/articles/1125550/?utm_campaign=1125550&utm_source=habrahabr&utm_medium=rss)
+- [Пример использования Bootstrap](https://habr.com/ru/articles/1125830/?utm_campaign=1125830&utm_source=habrahabr&utm_medium=rss)
+- [Рак митохондрии и BDNF](https://habr.com/ru/articles/1125826/?utm_campaign=1125826&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
