@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Однобитный АЦП из SPI-трансивера на STM32](https://habr.com/ru/articles/1125568/?utm_campaign=1125568&utm_source=habrahabr&utm_medium=rss)
-- [Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году](https://habr.com/ru/articles/1125570/?utm_campaign=1125570&utm_source=habrahabr&utm_medium=rss)
-- [AnyDesk DeskRT VS Русский EVRTCK](https://habr.com/ru/articles/1125566/?utm_campaign=1125566&utm_source=habrahabr&utm_medium=rss)
-- [Влияние BDNF на передачу митохондрий онкологическим клеткам](https://habr.com/ru/articles/1125560/?utm_campaign=1125560&utm_source=habrahabr&utm_medium=rss)
-- [Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам](https://habr.com/ru/articles/1125556/?utm_campaign=1125556&utm_source=habrahabr&utm_medium=rss)
+- [Microsoft раскрыла способы защиты от неисправленной уязвимости в протоколе Windows SMB](https://habr.com/ru/articles/1125604/?utm_campaign=1125604&utm_source=habrahabr&utm_medium=rss)
+- [Один выброс GPS, два свидетеля. Как граница окна меняет скорость с 5 до 15 км/ч](https://habr.com/ru/articles/1125600/?utm_campaign=1125600&utm_source=habrahabr&utm_medium=rss)
+- [Obsidian для студента: как бы я организовал учёбу, если бы снова поступил в университет](https://habr.com/ru/articles/1125598/?utm_campaign=1125598&utm_source=habrahabr&utm_medium=rss)
+- [Из AppStore удалили WatchFlow — обновлённое приложение «VK Видео»](https://habr.com/ru/articles/1125596/?utm_campaign=1125596&utm_source=habrahabr&utm_medium=rss)
+- [Современный ООП в C#: records, primary constructors, field и extension‑блоки — все фичи с C# 9 по C# 14](https://habr.com/ru/articles/1125518/?utm_campaign=1125518&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
