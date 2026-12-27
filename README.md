@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Радиосвязь без единого бита: DeepJSCC + Wavelet OFDM для семантической передачи видео на 5.8 ГГц](https://habr.com/ru/articles/1125546/?utm_campaign=1125546&utm_source=habrahabr&utm_medium=rss)
-- [Полная функция Кеплера: как закон движения планет превращает пилу в меандр](https://habr.com/ru/articles/1125456/?utm_campaign=1125456&utm_source=habrahabr&utm_medium=rss)
-- [Куда исчезли 444 байта?](https://habr.com/ru/articles/1125540/?utm_campaign=1125540&utm_source=habrahabr&utm_medium=rss)
-- [Световой будильник из дешёвого китайского светильника: стадия планирования](https://habr.com/ru/articles/1125538/?utm_campaign=1125538&utm_source=habrahabr&utm_medium=rss)
-- [Прошивка иглой и медной проволокой: как в 1969 году собирали память для полёта на Луну](https://habr.com/ru/articles/1125536/?utm_campaign=1125536&utm_source=habrahabr&utm_medium=rss)
+- [Однобитный АЦП из SPI-трансивера на STM32](https://habr.com/ru/articles/1125568/?utm_campaign=1125568&utm_source=habrahabr&utm_medium=rss)
+- [Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году](https://habr.com/ru/articles/1125570/?utm_campaign=1125570&utm_source=habrahabr&utm_medium=rss)
+- [AnyDesk DeskRT VS Русский EVRTCK](https://habr.com/ru/articles/1125566/?utm_campaign=1125566&utm_source=habrahabr&utm_medium=rss)
+- [Влияние BDNF на передачу митохондрий онкологическим клеткам](https://habr.com/ru/articles/1125560/?utm_campaign=1125560&utm_source=habrahabr&utm_medium=rss)
+- [Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам](https://habr.com/ru/articles/1125556/?utm_campaign=1125556&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
