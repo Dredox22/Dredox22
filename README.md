@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Microsoft раскрыла способы защиты от неисправленной уязвимости в протоколе Windows SMB](https://habr.com/ru/articles/1125604/?utm_campaign=1125604&utm_source=habrahabr&utm_medium=rss)
-- [Один выброс GPS, два свидетеля. Как граница окна меняет скорость с 5 до 15 км/ч](https://habr.com/ru/articles/1125600/?utm_campaign=1125600&utm_source=habrahabr&utm_medium=rss)
-- [Obsidian для студента: как бы я организовал учёбу, если бы снова поступил в университет](https://habr.com/ru/articles/1125598/?utm_campaign=1125598&utm_source=habrahabr&utm_medium=rss)
-- [Из AppStore удалили WatchFlow — обновлённое приложение «VK Видео»](https://habr.com/ru/articles/1125596/?utm_campaign=1125596&utm_source=habrahabr&utm_medium=rss)
-- [Современный ООП в C#: records, primary constructors, field и extension‑блоки — все фичи с C# 9 по C# 14](https://habr.com/ru/articles/1125518/?utm_campaign=1125518&utm_source=habrahabr&utm_medium=rss)
+- [Один Дед Мороз, 4 нейросети и немного о разнице в восприятии реальности…](https://habr.com/ru/articles/1125764/?utm_campaign=1125764&utm_source=habrahabr&utm_medium=rss)
+- [Почему мне так нравится не программировать?](https://habr.com/ru/companies/pt/articles/1121394/?utm_campaign=1121394&utm_source=habrahabr&utm_medium=rss)
+- [Топ-10 ошибок, найденных в Go проектах за 2026 год](https://habr.com/ru/companies/pvs-studio/articles/1125746/?utm_campaign=1125746&utm_source=habrahabr&utm_medium=rss)
+- [Две частоты одной DOS-игры: 70,0863 Гц и 14,3 МГц](https://habr.com/ru/articles/1125740/?utm_campaign=1125740&utm_source=habrahabr&utm_medium=rss)
+- [Strata + Qwen4-35b-a3b на NVIDIA GeForce RTX 3070, 8 GB](https://habr.com/ru/articles/1125736/?utm_campaign=1125736&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
