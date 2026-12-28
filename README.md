@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Написание технических статей стало совершенно бессмысленным](https://habr.com/ru/articles/1125834/?utm_campaign=1125834&utm_source=habrahabr&utm_medium=rss)
-- [У истоков статанализа голосований депутатов: Дункан Макрэй и его подход](https://habr.com/ru/articles/1125832/?utm_campaign=1125832&utm_source=habrahabr&utm_medium=rss)
-- [Как я слежу за командой ИИ-агентов по выражению лица их руководителя](https://habr.com/ru/articles/1125550/?utm_campaign=1125550&utm_source=habrahabr&utm_medium=rss)
-- [Пример использования Bootstrap](https://habr.com/ru/articles/1125830/?utm_campaign=1125830&utm_source=habrahabr&utm_medium=rss)
-- [Рак митохондрии и BDNF](https://habr.com/ru/articles/1125826/?utm_campaign=1125826&utm_source=habrahabr&utm_medium=rss)
+- [Графический движок на Scala и Vulkan. Нет, не тормозит](https://habr.com/ru/articles/1125868/?utm_campaign=1125868&utm_source=habrahabr&utm_medium=rss)
+- [TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке](https://habr.com/ru/articles/1125866/?utm_campaign=1125866&utm_source=habrahabr&utm_medium=rss)
+- [Чем заняться в праздники: бесплатные курсы по DevOps, K8s, бизнесу, журналистике, корректуре и т.п. на damn.academy](https://habr.com/ru/articles/1125864/?utm_campaign=1125864&utm_source=habrahabr&utm_medium=rss)
+- [Как я решил сэкономить на мониторинге видеорекламы и при чём тут шоколадный батончик](https://habr.com/ru/articles/1125862/?utm_campaign=1125862&utm_source=habrahabr&utm_medium=rss)
+- [Как я за день сделал себе симулятор местоположения](https://habr.com/ru/articles/1125860/?utm_campaign=1125860&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
