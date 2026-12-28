@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Графический движок на Scala и Vulkan. Нет, не тормозит](https://habr.com/ru/articles/1125868/?utm_campaign=1125868&utm_source=habrahabr&utm_medium=rss)
-- [TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке](https://habr.com/ru/articles/1125866/?utm_campaign=1125866&utm_source=habrahabr&utm_medium=rss)
-- [Чем заняться в праздники: бесплатные курсы по DevOps, K8s, бизнесу, журналистике, корректуре и т.п. на damn.academy](https://habr.com/ru/articles/1125864/?utm_campaign=1125864&utm_source=habrahabr&utm_medium=rss)
-- [Как я решил сэкономить на мониторинге видеорекламы и при чём тут шоколадный батончик](https://habr.com/ru/articles/1125862/?utm_campaign=1125862&utm_source=habrahabr&utm_medium=rss)
-- [Как я за день сделал себе симулятор местоположения](https://habr.com/ru/articles/1125860/?utm_campaign=1125860&utm_source=habrahabr&utm_medium=rss)
+- [10 самых интересных ошибок в Java проектах за 2026 год](https://habr.com/ru/companies/pvs-studio/articles/1125926/?utm_campaign=1125926&utm_source=habrahabr&utm_medium=rss)
+- [Как мой вымышленный друг Аркадий год платил за «органическую динамику» — и что мы нашли на его сайте за пять минут](https://habr.com/ru/articles/1125378/?utm_campaign=1125378&utm_source=habrahabr&utm_medium=rss)
+- [Гипотеза Римана доказана с помощью ИИ: что именно доказано и почему это ещё не конец истории](https://habr.com/ru/articles/1125924/?utm_campaign=1125924&utm_source=habrahabr&utm_medium=rss)
+- [От старых дискет до новой архитектуры БК: история создания АЗБК](https://habr.com/ru/articles/1125584/?utm_campaign=1125584&utm_source=habrahabr&utm_medium=rss)
+- [Как не утонуть в устаревших зависимостях, когда у тебя десяток репозиториев](https://habr.com/ru/articles/1125804/?utm_campaign=1125804&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
