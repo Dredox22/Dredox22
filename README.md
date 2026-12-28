@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [10 самых интересных ошибок в Java проектах за 2026 год](https://habr.com/ru/companies/pvs-studio/articles/1125926/?utm_campaign=1125926&utm_source=habrahabr&utm_medium=rss)
-- [Как мой вымышленный друг Аркадий год платил за «органическую динамику» — и что мы нашли на его сайте за пять минут](https://habr.com/ru/articles/1125378/?utm_campaign=1125378&utm_source=habrahabr&utm_medium=rss)
-- [Гипотеза Римана доказана с помощью ИИ: что именно доказано и почему это ещё не конец истории](https://habr.com/ru/articles/1125924/?utm_campaign=1125924&utm_source=habrahabr&utm_medium=rss)
-- [От старых дискет до новой архитектуры БК: история создания АЗБК](https://habr.com/ru/articles/1125584/?utm_campaign=1125584&utm_source=habrahabr&utm_medium=rss)
-- [Как не утонуть в устаревших зависимостях, когда у тебя десяток репозиториев](https://habr.com/ru/articles/1125804/?utm_campaign=1125804&utm_source=habrahabr&utm_medium=rss)
+- [Мне не хватало Punto Switcher в Linux. Но теперь у нас есть нейросети](https://habr.com/ru/articles/1126322/?utm_campaign=1126322&utm_source=habrahabr&utm_medium=rss)
+- [Почему известность вашего IT-стартапа может ничего не стоить](https://habr.com/ru/articles/1126316/?utm_campaign=1126316&utm_source=habrahabr&utm_medium=rss)
+- [Я заставил четырёх гуру рынка разметить один график. А потом подсунул им перетасованную колоду](https://habr.com/ru/articles/1126312/?utm_campaign=1126312&utm_source=habrahabr&utm_medium=rss)
+- [SpeakerLab 1.2.3: получение Root, постоянный SSH/SFTP и модификация прошивки Xiaomi Mi Smart Speaker с марусей](https://habr.com/ru/articles/1126308/?utm_campaign=1126308&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] 31 декабря заканчивается OSS-поддержка Spring Boot 4.0](https://habr.com/ru/articles/1126306/?utm_campaign=1126306&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
