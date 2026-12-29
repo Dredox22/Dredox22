@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Проигрыватель Voice для аудиокниг](https://habr.com/ru/articles/1126424/?utm_campaign=1126424&utm_source=habrahabr&utm_medium=rss)
-- [Мой навигатор переехал на Android и научился подсказывать другим навигаторам, где вы находитесь](https://habr.com/ru/articles/1126422/?utm_campaign=1126422&utm_source=habrahabr&utm_medium=rss)
-- [Новогодний детектив: дело о четырёх пропавших инструкциях](https://habr.com/ru/articles/1126296/?utm_campaign=1126296&utm_source=habrahabr&utm_medium=rss)
-- [Дыхание популяции. Как мы искали скрытую кооперацию ИИ‑агентов](https://habr.com/ru/articles/1126406/?utm_campaign=1126406&utm_source=habrahabr&utm_medium=rss)
-- [Я исправил главный недостаток C#](https://habr.com/ru/articles/1126402/?utm_campaign=1126402&utm_source=habrahabr&utm_medium=rss)
+- [Кто читает ваш llms.txt: проверяем по access-логу и не обманываем себя](https://habr.com/ru/articles/1126576/?utm_campaign=1126576&utm_source=habrahabr&utm_medium=rss)
+- [База данных — часть приложения. Что умеет Database в GigaIDE 2026.2 в Community-режиме](https://habr.com/ru/companies/sberbank/articles/1125120/?utm_campaign=1125120&utm_source=habrahabr&utm_medium=rss)
+- [Valve ускорила верификацию разработчиков в Steam](https://habr.com/ru/articles/1126572/?utm_campaign=1126572&utm_source=habrahabr&utm_medium=rss)
+- [ChatGPT 6.2 Astra проиграла людям конкурс смешных подписей в 74% сравнений](https://habr.com/ru/companies/syntx_ai/articles/1126110/?utm_campaign=1126110&utm_source=habrahabr&utm_medium=rss)
+- [Как мы используем pytest для подготовки данных к ручным проверкам](https://habr.com/ru/articles/1126564/?utm_campaign=1126564&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
