@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Мне не хватало Punto Switcher в Linux. Но теперь у нас есть нейросети](https://habr.com/ru/articles/1126322/?utm_campaign=1126322&utm_source=habrahabr&utm_medium=rss)
-- [Почему известность вашего IT-стартапа может ничего не стоить](https://habr.com/ru/articles/1126316/?utm_campaign=1126316&utm_source=habrahabr&utm_medium=rss)
-- [Я заставил четырёх гуру рынка разметить один график. А потом подсунул им перетасованную колоду](https://habr.com/ru/articles/1126312/?utm_campaign=1126312&utm_source=habrahabr&utm_medium=rss)
-- [SpeakerLab 1.2.3: получение Root, постоянный SSH/SFTP и модификация прошивки Xiaomi Mi Smart Speaker с марусей](https://habr.com/ru/articles/1126308/?utm_campaign=1126308&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] 31 декабря заканчивается OSS-поддержка Spring Boot 4.0](https://habr.com/ru/articles/1126306/?utm_campaign=1126306&utm_source=habrahabr&utm_medium=rss)
+- [Проигрыватель Voice для аудиокниг](https://habr.com/ru/articles/1126424/?utm_campaign=1126424&utm_source=habrahabr&utm_medium=rss)
+- [Мой навигатор переехал на Android и научился подсказывать другим навигаторам, где вы находитесь](https://habr.com/ru/articles/1126422/?utm_campaign=1126422&utm_source=habrahabr&utm_medium=rss)
+- [Новогодний детектив: дело о четырёх пропавших инструкциях](https://habr.com/ru/articles/1126296/?utm_campaign=1126296&utm_source=habrahabr&utm_medium=rss)
+- [Дыхание популяции. Как мы искали скрытую кооперацию ИИ‑агентов](https://habr.com/ru/articles/1126406/?utm_campaign=1126406&utm_source=habrahabr&utm_medium=rss)
+- [Я исправил главный недостаток C#](https://habr.com/ru/articles/1126402/?utm_campaign=1126402&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
