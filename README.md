@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Кто читает ваш llms.txt: проверяем по access-логу и не обманываем себя](https://habr.com/ru/articles/1126576/?utm_campaign=1126576&utm_source=habrahabr&utm_medium=rss)
-- [База данных — часть приложения. Что умеет Database в GigaIDE 2026.2 в Community-режиме](https://habr.com/ru/companies/sberbank/articles/1125120/?utm_campaign=1125120&utm_source=habrahabr&utm_medium=rss)
-- [Valve ускорила верификацию разработчиков в Steam](https://habr.com/ru/articles/1126572/?utm_campaign=1126572&utm_source=habrahabr&utm_medium=rss)
-- [ChatGPT 6.2 Astra проиграла людям конкурс смешных подписей в 74% сравнений](https://habr.com/ru/companies/syntx_ai/articles/1126110/?utm_campaign=1126110&utm_source=habrahabr&utm_medium=rss)
-- [Как мы используем pytest для подготовки данных к ручным проверкам](https://habr.com/ru/articles/1126564/?utm_campaign=1126564&utm_source=habrahabr&utm_medium=rss)
+- [Databasus в 2026-м: физические бэкапы PostgreSQL, независимость от 1-го ЦОДа и open source без PRов из-за вайбкодеров](https://habr.com/ru/articles/1126758/?utm_campaign=1126758&utm_source=habrahabr&utm_medium=rss)
+- [1090 МГц, PPM и код Гиллама: декодируем сигналы самолётов ADS-B на чистом Python](https://habr.com/ru/articles/1126786/?utm_campaign=1126786&utm_source=habrahabr&utm_medium=rss)
+- [Как из рогатки на Canvas выросла 3D‑игра с кооперативом](https://habr.com/ru/articles/1126810/?utm_campaign=1126810&utm_source=habrahabr&utm_medium=rss)
+- [Итоги 2026 года в ИИ](https://habr.com/ru/articles/1126808/?utm_campaign=1126808&utm_source=habrahabr&utm_medium=rss)
+- [Итоги года: гонка ИИ ускорилась в 3,5 раза](https://habr.com/ru/articles/1126800/?utm_campaign=1126800&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
