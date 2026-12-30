@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Databasus в 2026-м: физические бэкапы PostgreSQL, независимость от 1-го ЦОДа и open source без PRов из-за вайбкодеров](https://habr.com/ru/articles/1126758/?utm_campaign=1126758&utm_source=habrahabr&utm_medium=rss)
-- [1090 МГц, PPM и код Гиллама: декодируем сигналы самолётов ADS-B на чистом Python](https://habr.com/ru/articles/1126786/?utm_campaign=1126786&utm_source=habrahabr&utm_medium=rss)
-- [Как из рогатки на Canvas выросла 3D‑игра с кооперативом](https://habr.com/ru/articles/1126810/?utm_campaign=1126810&utm_source=habrahabr&utm_medium=rss)
-- [Итоги 2026 года в ИИ](https://habr.com/ru/articles/1126808/?utm_campaign=1126808&utm_source=habrahabr&utm_medium=rss)
-- [Итоги года: гонка ИИ ускорилась в 3,5 раза](https://habr.com/ru/articles/1126800/?utm_campaign=1126800&utm_source=habrahabr&utm_medium=rss)
+- [Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик](https://habr.com/ru/articles/1126854/?utm_campaign=1126854&utm_source=habrahabr&utm_medium=rss)
+- [TrustLang — безопасный C++ без переписывания проекта](https://habr.com/ru/articles/1126846/?utm_campaign=1126846&utm_source=habrahabr&utm_medium=rss)
+- [Идеальная SCADA: что изменилось за 10 лет?](https://habr.com/ru/articles/1126844/?utm_campaign=1126844&utm_source=habrahabr&utm_medium=rss)
+- [Качественный сдвиг: как прошёл этап «Комплексирование» конкурса «Экспедиция. Data Science»](https://habr.com/ru/articles/1126836/?utm_campaign=1126836&utm_source=habrahabr&utm_medium=rss)
+- [Ужасы цифровой обработки сигналов &lpar;квазиматематические опусы&rpar;](https://habr.com/ru/articles/1126822/?utm_campaign=1126822&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
