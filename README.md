@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Первая научная история native языков 2026 года](https://habr.com/ru/articles/1127152/?utm_campaign=1127152&utm_source=habrahabr&utm_medium=rss)
-- [C++: nonsense-cost abstractions](https://habr.com/ru/articles/1127144/?utm_campaign=1127144&utm_source=habrahabr&utm_medium=rss)
-- [О концепции модуля и виртуальных слайсах](https://habr.com/ru/articles/1127140/?utm_campaign=1127140&utm_source=habrahabr&utm_medium=rss)
-- [Китайский завод назвал условия окупаемости человекоподобного робота. Пока он работает вдвое медленнее человека](https://habr.com/ru/articles/1127136/?utm_campaign=1127136&utm_source=habrahabr&utm_medium=rss)
-- [Взлом энтропийного парадокса Рукописи Войнича: моделируем 9-розеточную вольвеллу и номенклатор XV века на Python](https://habr.com/ru/articles/1124452/?utm_campaign=1124452&utm_source=habrahabr&utm_medium=rss)
+- [Календарная сезонность доходности BTC и ETH](https://habr.com/ru/articles/1127216/?utm_campaign=1127216&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Паттерны проектирования API, о которых вам никто не расскажет](https://habr.com/ru/articles/1127206/?utm_campaign=1127206&utm_source=habrahabr&utm_medium=rss)
+- [40 сломанных сканер-колец за год: как, решая проблему учёта, я создал ТСД за 3000 ₽](https://habr.com/ru/articles/1127204/?utm_campaign=1127204&utm_source=habrahabr&utm_medium=rss)
+- [Полностью рабочая коза, проверено программистами](https://habr.com/ru/articles/1127022/?utm_campaign=1127022&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] «На этой бескрайней равнине, в волнах этой эпохи»: итоги 2026 года от инженера DeepSeek](https://habr.com/ru/articles/1127196/?utm_campaign=1127196&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
