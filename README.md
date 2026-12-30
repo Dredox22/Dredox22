@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [pg_anon 1.13.0 — меньше ручной работы при маскировании данных в PostgreSQL &lpar;инструмент open-source&rpar;](https://habr.com/ru/companies/tantor/articles/1126824/?utm_campaign=1126824&utm_source=habrahabr&utm_medium=rss)
-- [Заставляем ИИ-агента объяснить свои решения](https://habr.com/ru/companies/ru_mts/articles/1115042/?utm_campaign=1115042&utm_source=habrahabr&utm_medium=rss)
-- [Когда Python встречается с оптикой: как KivyMD объединил Material Design 3 и iOS Liquid Glass](https://habr.com/ru/articles/1126922/?utm_campaign=1126922&utm_source=habrahabr&utm_medium=rss)
-- [Сап, Хабр. Мы подняли двач из 2007-го, и сервера у него нет](https://habr.com/ru/articles/1126920/?utm_campaign=1126920&utm_source=habrahabr&utm_medium=rss)
-- [Адаптация ИИ trellis‑silicon для работы с ограниченным объемом оперативной памяти](https://habr.com/ru/articles/1126916/?utm_campaign=1126916&utm_source=habrahabr&utm_medium=rss)
+- [Первая научная история native языков 2026 года](https://habr.com/ru/articles/1127152/?utm_campaign=1127152&utm_source=habrahabr&utm_medium=rss)
+- [C++: nonsense-cost abstractions](https://habr.com/ru/articles/1127144/?utm_campaign=1127144&utm_source=habrahabr&utm_medium=rss)
+- [О концепции модуля и виртуальных слайсах](https://habr.com/ru/articles/1127140/?utm_campaign=1127140&utm_source=habrahabr&utm_medium=rss)
+- [Китайский завод назвал условия окупаемости человекоподобного робота. Пока он работает вдвое медленнее человека](https://habr.com/ru/articles/1127136/?utm_campaign=1127136&utm_source=habrahabr&utm_medium=rss)
+- [Взлом энтропийного парадокса Рукописи Войнича: моделируем 9-розеточную вольвеллу и номенклатор XV века на Python](https://habr.com/ru/articles/1124452/?utm_campaign=1124452&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
