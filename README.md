@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Почему вы гарантированно проиграете в казино и лотерею: ловушки мозга, на которых зарабатывают миллиарды](https://habr.com/ru/articles/1127234/?utm_campaign=1127234&utm_source=habrahabr&utm_medium=rss)
-- [Вайбкодинг 2026: Итоги года](https://habr.com/ru/articles/1127230/?utm_campaign=1127230&utm_source=habrahabr&utm_medium=rss)
-- [Как Silero научила Supertonic 3 говорить по-русски](https://habr.com/ru/articles/1127224/?utm_campaign=1127224&utm_source=habrahabr&utm_medium=rss)
-- [Юбилейный новогодний Хабрачат 2027](https://habr.com/ru/articles/1127158/?utm_campaign=1127158&utm_source=habrahabr&utm_medium=rss)
-- [Календарная сезонность доходности BTC и ETH](https://habr.com/ru/articles/1127216/?utm_campaign=1127216&utm_source=habrahabr&utm_medium=rss)
+- [Anthropic в центре скандалов, работа над ошибками в GPT-6.3, уязвимости в криптографии: главные события в ИИ за декабрь](https://habr.com/ru/companies/magnus-tech/articles/1127222/?utm_campaign=1127222&utm_source=habrahabr&utm_medium=rss)
+- [[Перевод] Как создавать образы контейнеров, не прибегая к Dockerfiles](https://habr.com/ru/articles/1127266/?utm_campaign=1127266&utm_source=habrahabr&utm_medium=rss)
+- [Как сделать афишу и аудиоанонс в GPTunneL и обновить их при переносе концерта](https://habr.com/ru/companies/gptunnel/articles/1127262/?utm_campaign=1127262&utm_source=habrahabr&utm_medium=rss)
+- [Тайна самого дешёвого кнопочника с Ozon: трехъядерный процессор за 500 рублей](https://habr.com/ru/articles/1127260/?utm_campaign=1127260&utm_source=habrahabr&utm_medium=rss)
+- [Применяем локальную нейросеть для разводки печатной платы](https://habr.com/ru/companies/ruvds/articles/1122632/?utm_campaign=1122632&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
