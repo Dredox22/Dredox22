@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
+- [Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android](https://habr.com/ru/articles/1127350/?utm_campaign=1127350&utm_source=habrahabr&utm_medium=rss)
+- [Под капотом хеш таблиц С++: почему boost::unordered_flat_map может быть быстрее std::unordered_map](https://habr.com/ru/articles/1120596/?utm_campaign=1120596&utm_source=habrahabr&utm_medium=rss)
+- [Почему градиентный спуск идёт зигзагами и когда помогает стандартизация](https://habr.com/ru/articles/1127354/?utm_campaign=1127354&utm_source=habrahabr&utm_medium=rss)
+- [WIA32 Embedded PLC теперь в Open Source](https://habr.com/ru/articles/1127352/?utm_campaign=1127352&utm_source=habrahabr&utm_medium=rss)
 - [Ушёл с Excel и собрал свою бухгалтерию на Kotlin Multiplatform: Android, Desktop, Web и платный PRO на самозанятого](https://habr.com/ru/articles/1127342/?utm_campaign=1127342&utm_source=habrahabr&utm_medium=rss)
-- [Вторая жизнь планшета Lenovo Yoga 2: стильная фоторамка с управлением по SSH. Оптимизируем систему и запускаем слайд-шоу](https://habr.com/ru/articles/1120582/?utm_campaign=1120582&utm_source=habrahabr&utm_medium=rss)
-- [Что переживает поворот экрана в Compose — remember, retain и rememberSaveable](https://habr.com/ru/articles/1127334/?utm_campaign=1127334&utm_source=habrahabr&utm_medium=rss)
-- [Эволюция RxJS](https://habr.com/ru/articles/1007472/?utm_campaign=1007472&utm_source=habrahabr&utm_medium=rss)
-- [Что общего у заставки Windows XP и лава-лампы?](https://habr.com/ru/articles/1127332/?utm_campaign=1127332&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
