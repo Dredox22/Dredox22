@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Anthropic в центре скандалов, работа над ошибками в GPT-6.3, уязвимости в криптографии: главные события в ИИ за декабрь](https://habr.com/ru/companies/magnus-tech/articles/1127222/?utm_campaign=1127222&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] Как создавать образы контейнеров, не прибегая к Dockerfiles](https://habr.com/ru/articles/1127266/?utm_campaign=1127266&utm_source=habrahabr&utm_medium=rss)
-- [Как сделать афишу и аудиоанонс в GPTunneL и обновить их при переносе концерта](https://habr.com/ru/companies/gptunnel/articles/1127262/?utm_campaign=1127262&utm_source=habrahabr&utm_medium=rss)
-- [Тайна самого дешёвого кнопочника с Ozon: трехъядерный процессор за 500 рублей](https://habr.com/ru/articles/1127260/?utm_campaign=1127260&utm_source=habrahabr&utm_medium=rss)
-- [Применяем локальную нейросеть для разводки печатной платы](https://habr.com/ru/companies/ruvds/articles/1122632/?utm_campaign=1122632&utm_source=habrahabr&utm_medium=rss)
+- [Ушёл с Excel и собрал свою бухгалтерию на Kotlin Multiplatform: Android, Desktop, Web и платный PRO на самозанятого](https://habr.com/ru/articles/1127342/?utm_campaign=1127342&utm_source=habrahabr&utm_medium=rss)
+- [Вторая жизнь планшета Lenovo Yoga 2: стильная фоторамка с управлением по SSH. Оптимизируем систему и запускаем слайд-шоу](https://habr.com/ru/articles/1120582/?utm_campaign=1120582&utm_source=habrahabr&utm_medium=rss)
+- [Что переживает поворот экрана в Compose — remember, retain и rememberSaveable](https://habr.com/ru/articles/1127334/?utm_campaign=1127334&utm_source=habrahabr&utm_medium=rss)
+- [Эволюция RxJS](https://habr.com/ru/articles/1007472/?utm_campaign=1007472&utm_source=habrahabr&utm_medium=rss)
+- [Что общего у заставки Windows XP и лава-лампы?](https://habr.com/ru/articles/1127332/?utm_campaign=1127332&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
