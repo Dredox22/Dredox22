@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
+- [Почему вы гарантированно проиграете в казино и лотерею: ловушки мозга, на которых зарабатывают миллиарды](https://habr.com/ru/articles/1127234/?utm_campaign=1127234&utm_source=habrahabr&utm_medium=rss)
+- [Вайбкодинг 2026: Итоги года](https://habr.com/ru/articles/1127230/?utm_campaign=1127230&utm_source=habrahabr&utm_medium=rss)
+- [Как Silero научила Supertonic 3 говорить по-русски](https://habr.com/ru/articles/1127224/?utm_campaign=1127224&utm_source=habrahabr&utm_medium=rss)
+- [Юбилейный новогодний Хабрачат 2027](https://habr.com/ru/articles/1127158/?utm_campaign=1127158&utm_source=habrahabr&utm_medium=rss)
 - [Календарная сезонность доходности BTC и ETH](https://habr.com/ru/articles/1127216/?utm_campaign=1127216&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] Паттерны проектирования API, о которых вам никто не расскажет](https://habr.com/ru/articles/1127206/?utm_campaign=1127206&utm_source=habrahabr&utm_medium=rss)
-- [40 сломанных сканер-колец за год: как, решая проблему учёта, я создал ТСД за 3000 ₽](https://habr.com/ru/articles/1127204/?utm_campaign=1127204&utm_source=habrahabr&utm_medium=rss)
-- [Полностью рабочая коза, проверено программистами](https://habr.com/ru/articles/1127022/?utm_campaign=1127022&utm_source=habrahabr&utm_medium=rss)
-- [[Перевод] «На этой бескрайней равнине, в волнах этой эпохи»: итоги 2026 года от инженера DeepSeek](https://habr.com/ru/articles/1127196/?utm_campaign=1127196&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
