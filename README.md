@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
+- [Релиз LinuxConsole 2026](https://habr.com/ru/articles/1127314/?utm_campaign=1127314&utm_source=habrahabr&utm_medium=rss)
+- [Вышло обновление 7-Zip 26.07](https://habr.com/ru/articles/1127182/?utm_campaign=1127182&utm_source=habrahabr&utm_medium=rss)
 - [Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android](https://habr.com/ru/articles/1127350/?utm_campaign=1127350&utm_source=habrahabr&utm_medium=rss)
-- [Под капотом хеш таблиц С++: почему boost::unordered_flat_map может быть быстрее std::unordered_map](https://habr.com/ru/articles/1120596/?utm_campaign=1120596&utm_source=habrahabr&utm_medium=rss)
+- [Под капотом хеш-таблиц С++: почему boost::unordered_flat_map может быть быстрее std::unordered_map](https://habr.com/ru/articles/1120596/?utm_campaign=1120596&utm_source=habrahabr&utm_medium=rss)
 - [Почему градиентный спуск идёт зигзагами и когда помогает стандартизация](https://habr.com/ru/articles/1127354/?utm_campaign=1127354&utm_source=habrahabr&utm_medium=rss)
-- [WIA32 Embedded PLC теперь в Open Source](https://habr.com/ru/articles/1127352/?utm_campaign=1127352&utm_source=habrahabr&utm_medium=rss)
-- [Ушёл с Excel и собрал свою бухгалтерию на Kotlin Multiplatform: Android, Desktop, Web и платный PRO на самозанятого](https://habr.com/ru/articles/1127342/?utm_campaign=1127342&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
