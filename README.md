@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Релиз LinuxConsole 2026](https://habr.com/ru/articles/1127314/?utm_campaign=1127314&utm_source=habrahabr&utm_medium=rss)
-- [Вышло обновление 7-Zip 26.07](https://habr.com/ru/articles/1127182/?utm_campaign=1127182&utm_source=habrahabr&utm_medium=rss)
-- [Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android](https://habr.com/ru/articles/1127350/?utm_campaign=1127350&utm_source=habrahabr&utm_medium=rss)
-- [Под капотом хеш-таблиц С++: почему boost::unordered_flat_map может быть быстрее std::unordered_map](https://habr.com/ru/articles/1120596/?utm_campaign=1120596&utm_source=habrahabr&utm_medium=rss)
-- [Почему градиентный спуск идёт зигзагами и когда помогает стандартизация](https://habr.com/ru/articles/1127354/?utm_campaign=1127354&utm_source=habrahabr&utm_medium=rss)
+- [Мир нейрослопа 2027: как изменится потребление книг, фильмов и видеоигр в эпоху их переизбытка](https://habr.com/ru/articles/1127408/?utm_campaign=1127408&utm_source=habrahabr&utm_medium=rss)
+- [Зачем я делаю MCPHere](https://habr.com/ru/articles/1127450/?utm_campaign=1127450&utm_source=habrahabr&utm_medium=rss)
+- [Сплиттер для АБ-тестов изнутри. Соль, слои и 15,000 АА-тестов. Opensource сплитовалка для web и app](https://habr.com/ru/articles/1127448/?utm_campaign=1127448&utm_source=habrahabr&utm_medium=rss)
+- [Почему в 2027 году мы всё ещё пользуемся Ramus?](https://habr.com/ru/articles/1127446/?utm_campaign=1127446&utm_source=habrahabr&utm_medium=rss)
+- [Как поменять device-mode в Mikrotik hap ac2 дистанционно](https://habr.com/ru/articles/1127444/?utm_campaign=1127444&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
