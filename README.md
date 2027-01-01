@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Мир нейрослопа 2027: как изменится потребление книг, фильмов и видеоигр в эпоху их переизбытка](https://habr.com/ru/articles/1127408/?utm_campaign=1127408&utm_source=habrahabr&utm_medium=rss)
-- [Зачем я делаю MCPHere](https://habr.com/ru/articles/1127450/?utm_campaign=1127450&utm_source=habrahabr&utm_medium=rss)
-- [Сплиттер для АБ-тестов изнутри. Соль, слои и 15,000 АА-тестов. Opensource сплитовалка для web и app](https://habr.com/ru/articles/1127448/?utm_campaign=1127448&utm_source=habrahabr&utm_medium=rss)
-- [Почему в 2027 году мы всё ещё пользуемся Ramus?](https://habr.com/ru/articles/1127446/?utm_campaign=1127446&utm_source=habrahabr&utm_medium=rss)
-- [Как поменять device-mode в Mikrotik hap ac2 дистанционно](https://habr.com/ru/articles/1127444/?utm_campaign=1127444&utm_source=habrahabr&utm_medium=rss)
+- [Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата](https://habr.com/ru/articles/1127498/?utm_campaign=1127498&utm_source=habrahabr&utm_medium=rss)
+- [MMORPG в Telegram: как я создал игру, в которой есть куда расти](https://habr.com/ru/articles/1127490/?utm_campaign=1127490&utm_source=habrahabr&utm_medium=rss)
+- [KaraAj 1.0.0: как я написал язык программирования на карачаево-балкарском с лексером, парсером Пратта и горутинами](https://habr.com/ru/articles/1127484/?utm_campaign=1127484&utm_source=habrahabr&utm_medium=rss)
+- [Так ли важен порядок полей в таблице в MS SQL и PostgreSQL?](https://habr.com/ru/articles/1127482/?utm_campaign=1127482&utm_source=habrahabr&utm_medium=rss)
+- [С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI](https://habr.com/ru/articles/1127480/?utm_campaign=1127480&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
