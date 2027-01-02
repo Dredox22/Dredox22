@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата](https://habr.com/ru/articles/1127498/?utm_campaign=1127498&utm_source=habrahabr&utm_medium=rss)
-- [MMORPG в Telegram: как я создал игру, в которой есть куда расти](https://habr.com/ru/articles/1127490/?utm_campaign=1127490&utm_source=habrahabr&utm_medium=rss)
-- [KaraAj 1.0.0: как я написал язык программирования на карачаево-балкарском с лексером, парсером Пратта и горутинами](https://habr.com/ru/articles/1127484/?utm_campaign=1127484&utm_source=habrahabr&utm_medium=rss)
-- [Так ли важен порядок полей в таблице в MS SQL и PostgreSQL?](https://habr.com/ru/articles/1127482/?utm_campaign=1127482&utm_source=habrahabr&utm_medium=rss)
-- [С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI](https://habr.com/ru/articles/1127480/?utm_campaign=1127480&utm_source=habrahabr&utm_medium=rss)
+- [«А девочка созрела» или теперь можно подружить ИИ агента с XWiki](https://habr.com/ru/articles/1127510/?utm_campaign=1127510&utm_source=habrahabr&utm_medium=rss)
+- [Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата](https://habr.com/ru/articles/1127498/?utm_campaign=1127498&utm_source=habrahabr&utm_medium=rss)
+- [MMORPG в Telegram: как я создал игру, в которой есть куда расти](https://habr.com/ru/articles/1127490/?utm_campaign=1127490&utm_source=habrahabr&utm_medium=rss)
+- [KaraAj 1.0.0: как я написал язык программирования на карачаево‑балкарском с лексером, парсером Пратта и горутинами](https://habr.com/ru/articles/1127484/?utm_campaign=1127484&utm_source=habrahabr&utm_medium=rss)
+- [Так ли важен порядок полей в таблице в MS SQL и PostgreSQL?](https://habr.com/ru/articles/1127482/?utm_campaign=1127482&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
