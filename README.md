@@ -85,11 +85,11 @@
 <h4 align="center"> :newspaper: Habr news :</h4>
 
 <!-- BLOG-POST-LIST:START -->
-- [«А девочка созрела» или теперь можно подружить ИИ агента с XWiki](https://habr.com/ru/articles/1127510/?utm_campaign=1127510&utm_source=habrahabr&utm_medium=rss)
-- [Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата](https://habr.com/ru/articles/1127498/?utm_campaign=1127498&utm_source=habrahabr&utm_medium=rss)
-- [MMORPG в Telegram: как я создал игру, в которой есть куда расти](https://habr.com/ru/articles/1127490/?utm_campaign=1127490&utm_source=habrahabr&utm_medium=rss)
-- [KaraAj 1.0.0: как я написал язык программирования на карачаево‑балкарском с лексером, парсером Пратта и горутинами](https://habr.com/ru/articles/1127484/?utm_campaign=1127484&utm_source=habrahabr&utm_medium=rss)
-- [Так ли важен порядок полей в таблице в MS SQL и PostgreSQL?](https://habr.com/ru/articles/1127482/?utm_campaign=1127482&utm_source=habrahabr&utm_medium=rss)
+- [Как проверить расчет закупки, если поставщики продают упаковками](https://habr.com/ru/articles/1127564/?utm_campaign=1127564&utm_source=habrahabr&utm_medium=rss)
+- [Как я ускорила построение HNSW на Go с помощью ILP, SIMD и батчинга](https://habr.com/ru/articles/1127568/?utm_campaign=1127568&utm_source=habrahabr&utm_medium=rss)
+- [TinyASR](https://habr.com/ru/articles/1127530/?utm_campaign=1127530&utm_source=habrahabr&utm_medium=rss)
+- [Архив в котике, шкаф в телефоне и следы в фотографиях](https://habr.com/ru/articles/1127566/?utm_campaign=1127566&utm_source=habrahabr&utm_medium=rss)
+- [Я перебрал 15 эмбеддеров для RAG, а потом посмотрел, как режу PDF](https://habr.com/ru/articles/1127556/?utm_campaign=1127556&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
 
 <br>
